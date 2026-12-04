@@ -1,0 +1,57 @@
+- !<AssetImportMetadata/e197a3be-c15c-48a1-acac-6160bb707712>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 0560d731-67f3-4ce5-b57b-0b4cd4ce961c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 0560d731-67f3-4ce5-b57b-0b4cd4ce961c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 511a3242-dcf4-498c-80e6-41017421dcdc
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/511a3242-dcf4-498c-80e6-41017421dcdc>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 2841f60f-653f-49b6-bda0-df1f987eb792
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    colliderSize: false
+    halfWidthCm: false
+    leftPanel: false
+    rightPanel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - leftPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      rightPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      halfWidthCm: !<float> 35.000000
+      colliderSize: !<Vec3> {x: 80.000000, y: 110.000000, z: 10.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LumenCurtain – pinch to open/close. Visual only, changes no reading.</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @input SceneObject leftPanel {"hint":"Left curtain panel."}'
+    - '// @input SceneObject rightPanel {"hint":"Right curtain panel."}'
+    - '// @input float halfWidthCm = 35 {"hint":"Half-width of the window opening (cm). Closed panels meet in the middle."}'
+    - '// @input vec3 colliderSize = {80,110,10} {"hint":"Collider box size (cm) — the pinch target."}'

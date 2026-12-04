@@ -35,6 +35,13 @@ I'm at my desk playing a game, with an agent running in the background. Without 
 - Bed copy: a small reading on the desk next to the gamepad, "Bed: .. lx" style, lying on the desk like the laptop number, text about 3 cm tall (default). It stays on the desk, never stuck to my view.
 - Standard button: as in the desk brief, the front-right corner of the desk, about 8 x 8 cm.
 
+### Stand-in shapes
+Visual only, added after the build because I asked: "the lamp should look like the photo I sent, and add walls".
+- Study lamp: white base about 12 x 12 x 3 cm, one upright pole at the back, a flat head bar about 30 x 4 x 1.5 cm held out level, LED face pointing down (sizes estimated from my photo). The head's underside is the 36 cm above the desk; the light model's source did not move.
+- Laptop: a thin base slab on the laptop footprint and a screen opened back about 105°. The footprint outline and the reading stay in front of the screen.
+- Walls: a back wall, one side wall at the desk end and a floor, faint, at the room edges (room about 350 x 215 cm, walls 282 cm high, default). The side toward me is left open. Editor only. Walls do not reflect or block light in the model; the readings are the same with or without them.
+- The window, curtain and chair are visual stand-ins; the curtain does not affect any reading.
+
 ## Hands and input
 - Drag the study lamp: pinch and drag across the desk. All readings update live: the laptop, the gamepad, the bed copy and the bed itself.
 - Toggle the study lamp: short pinch on the lamp, as in the desk brief.
@@ -90,6 +97,7 @@ Lux meter app, phone flat and facing up. The Lens never shows these; they are he
   - Reading lying down with the page held up in front of my face. This is how I read and scroll most often.
   - The glass book shelf in line with the laptop, higher up. Target 200 lx for the upright face where the spines are: my own choice, not confirmed from the standard (a figure commonly quoted for library bookshelves in EN 12464-1:2021; table and row not checked).
 - A second lamp or a brighter lamp to buy, to see whether the desk and the bed could reach 300 lx.
+- Daylight through the window and a day/night change that would change the readings, needs phone measurements first, out of scope now.
 
 ## Risks and open questions
 - C3 at 36 cm has not been run in LEAF. My estimate says it passes only on a small patch under the lamp, about 2.5% of the desk above 300 lx. This is the first job in the build chat, before any room-mode work, so new work does not sit on top of a flaky test. The build must set the scene lamp values (125.7 lm, head 36 cm, pole and shade lowered to match) and run C3 and report how far the lamp can move before C3 stops passing. If the margin is small, C3's wording comes back to me before it is changed.
