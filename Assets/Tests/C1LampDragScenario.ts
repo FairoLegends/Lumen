@@ -4,7 +4,7 @@ import {sleep} from "Leaf.lspkg/Utils/common/Utils"
 import {DefaultLeafInteractor} from "Leaf.lspkg/Interactors/interactor/DefaultLeafInteractor"
 import {waitReady, grabZone, log} from "./LumenLeafHelpers"
 
-// C1 - real SIK interaction: tap lamp on, drag over the footprint centre (fails then passes 500), then drag away.
+// C1 - real SIK interaction: tap lamp on, drag over the footprint centre (rises, stays below 300), then drag away.
 @component
 export class C1LampDragScenario extends Scenario {
   async run(): Promise<void> {
@@ -36,10 +36,10 @@ export class C1LampDragScenario extends Scenario {
     }
     const p1 = c.lampPosition
     const lux1 = c.averageLux
-    log("C1 toward: lamp " + p0 + " -> " + p1 + ", fp " + fp + ", lux " + lux0.toFixed(1) + " -> " + lux1.toFixed(1) + " (target 500)")
-    expect(lux0).toBeLessThan(500)
+    log("C1 toward: lamp " + p0 + " -> " + p1 + ", fp " + fp + ", lux " + lux0.toFixed(1) + " -> " + lux1.toFixed(1) + " (real lamp; stays below 300)")
     expect(new vec3(p1.x - fp.x, 0, p1.z - fp.z).length < 3).toBe(true)
-    expect(lux1).toBeGreaterThan(500)
+    // Real lamp (40 cd fitted, 36 cm): the laptop stays below 300 lx even with the lamp overhead.
+    expect(lux1).toBeLessThan(300)
     expect(Math.abs(p1.x - fp.x) < Math.abs(p0.x - fp.x)).toBe(true)
     expect(lux1).toBeGreaterThan(lux0)
     await ia.drag(grabZone("DeskLamp"), new vec3(-dx * 0.6, 0, 0), 1500)

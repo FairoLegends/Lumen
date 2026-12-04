@@ -1,0 +1,92 @@
+- !<AssetImportMetadata/959e3e84-e4b2-4085-9a69-f03b08a83fc0>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> b3cfde59-66ba-49c8-8df7-17baa3437a3a
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> b3cfde59-66ba-49c8-8df7-17baa3437a3a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 33a175e4-a7c2-48a2-bd15-d2d2d422a370
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/33a175e4-a7c2-48a2-bd15-d2d2d422a370>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 5b886c44-de52-4083-827e-b5ce9b0194c4
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bedCopy: false
+    bedHeatmap: false
+    bedReadout: false
+    bedSpot: false
+    bedSpotSizeCm: false
+    cameraObject: false
+    farLabelHeightCm: false
+    farLabelSize: false
+    gamepad: false
+    gamepadReadout: false
+    gamepadSizeCm: false
+    laptopHeatmapObject: false
+    laptopReadoutObject: false
+    nearDistanceCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - gamepad: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      gamepadReadout: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      bedSpot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      bedHeatmap: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      bedReadout: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      bedCopy: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      laptopHeatmapObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      laptopReadoutObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      gamepadSizeCm: !<Vec2> {x: 15.000000, y: 10.000000}
+      bedSpotSizeCm: !<Vec2> {x: 30.000000, y: 25.000000}
+      nearDistanceCm: !<float> 120.000000
+      farLabelSize: !<float> 440.000000
+      farLabelHeightCm: !<float> 20.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LumenRoom – gamepad, bed spot, bed copy, near/far</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input SceneObject gamepad {"hint":"Gamepad marker root; its world position is the centre of the marker on the desk."}'
+    - '// @input AssignableType_1 gamepadReadout {"hint":"Gamepad reading (flat on the desk)."}'
+    - '// @input SceneObject bedSpot {"hint":"Bed reading spot root; its world position is the centre of the spot on the mattress."}'
+    - '// @input AssignableType_2 bedHeatmap {"hint":"Heatmap on the bed reading spot."}'
+    - '// @input AssignableType_3 bedReadout {"hint":"Bed reading lying on the spot (shown when near)."}'
+    - '// @input AssignableType_4 bedCopy {"hint":"Copy of the bed reading lying on the desk next to the gamepad."}'
+    - '// @input SceneObject laptopHeatmapObject {"hint":"Laptop detail shown only when near: the desk heatmap."}'
+    - '// @input SceneObject laptopReadoutObject {"hint":"Laptop detail shown only when near: the flat laptop reading."}'
+    - '// @input SceneObject cameraObject {"hint":"Camera used for the near/far distance and for turning the far labels."}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Sizes"}'
+    - '// @input vec2 gamepadSizeCm = {15,10} {"hint":"Gamepad marker W x D (cm)."}'
+    - '// @input vec2 bedSpotSizeCm = {30,25} {"hint":"Bed reading spot W x D (cm), an open book."}'
+    - '// @input float nearDistanceCm = 120 {"hint":"A spot shows its detail when the camera is within this distance of it (cm)."}'
+    - '// @input float farLabelSize = 440 {"hint":"Font size of the far labels (about 6 cm tall at 440)."}'
+    - '// @input float farLabelHeightCm = 20 {"hint":"Height of the far label above its spot (cm)."}'
+    - '// @ui {"widget":"group_end"}'

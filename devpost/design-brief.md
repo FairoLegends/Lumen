@@ -2,67 +2,103 @@
 status: approved
 ---
 
-# Design brief: Lumen
+# Design brief: Lumen (room mode, revision 2)
+
+<!-- Revision of the approved desk brief after the live review (3 Dec 2026). The approved desk brief is kept unchanged in devpost/design-brief-v1-desk.md. Values I didn't choose are marked (default). -->
+
+## What changed since the desk brief
+- The live review said one desk and one lamp purchase is too narrow. This round covers my whole room: the desk and the bed.
+- The desk lamp is not a lamp I would buy. It is my own study lamp, with values fitted to a phone reading.
+- Desk mode stays, with my real measurements, and criterion 1 now states the real result with my lamp.
 
 ## The one spatial moment
-I'm sitting at my desk. I drag the desk lamp across the desk and watch the light land on the surface at real size. The average lux inside my laptop footprint rises or falls against the target, and the contour line where the light meets the target moves with it.
+I'm at my desk playing a game, with an agent running in the background. Without looking away from the screen, I see three numbers on the desk: my laptop, my gamepad, and a small copy of my bed's reading next to the gamepad ("Bed: .."). I move my study lamp. When it comes near the laptop, the laptop number goes up and the gamepad number changes, while the bed number stays where it is. One lamp can't cover the room. My room only has the ceiling light and this one lamp, and that's why my eyes get tired at this desk.
 
 ## Why it belongs on glasses
-- Uses: draws in the world (light drawn on the desk at real size, with the number sitting where the laptop sits); leaves your body free (both hands stay on the keyboard, one quick pinch to switch the standard).
-- Why it's better than the phone or laptop version: a lux meter or simulator on a screen gives one number or a top-down diagram. Here the light pattern, the under-target area and the shadow of my own head sit on the surface I actually work on, from where I sit.
+- Uses: draws in the world (the readings sit on the laptop, the gamepad and the bed, and the light map lies on each surface at real size); leaves your body free (I keep playing, both hands on the gamepad).
+- Why it's better than the phone or laptop version: a phone lux meter shows one spot at a time, and a simulator on the laptop would cover the game I'm playing. Here three readings sit where they belong, and I see them change together while my eyes stay on the screen.
 
 ## Product or overlay
-- Type: overlay in intent (my real lamps and desk), built as a product in the preview.
-- What the real version would sense: no lamp recognition. On the glasses I pinch my real lamps to place them, the desk surface comes from the glasses' surface detection, and my head position comes from the camera. Light is never sensed, only calculated.
-- Stand-in for the preview: a virtual desk and two virtual lamps at real size. The desk lamp is dragged with the mouse instead of moving a real lamp. My head is a sphere about 20 cm across at the camera position. All lux values are estimates calculated from the lamp values, not measurements; the Lens should say so in small text near the reading the first time it appears.
+- Type: overlay in intent (my real room, desk, bed and lamps), built as a product in the preview.
+- What the real version would sense: no lamp or furniture recognition. On the glasses I would pinch to place my lamps and spots, surfaces come from the glasses' surface detection, and my head position comes from the camera. There is no light sensor; every number is an estimate from the lamp values.
+- Stand-in for the preview: a virtual room built from simple shapes, at my measurements. A virtual desk, bed, ceiling fan light and study lamp. The study lamp is dragged with the mouse. My head is a sphere about 20 cm across at the camera position. On a real device the desk, bed, ceiling light and fan disable themselves, because there they are my real furniture.
 
 ## Where things live
-- Where the user is looking during the main task: down at the desk surface, mainly the laptop footprint on the left.
-- Desk: a virtual desk surface about 120 x 60 cm (default), top about 75 cm above the floor (default), in front of the user at start, about 40 cm away (default).
-- Ceiling light: 9 W LED bulb, about 800 lumens, bare, spreading light in all directions, about 200 cm above the desk, above the desk centre (default position). Fixed, not draggable (default).
-- Desk lamp: shaded, pointing down. 5 W LED, about 470 lumens (default), about 45 cm above the desk (default), downward cone about 120° wide (default). Draggable across the desk. Starts on the right half of the desk (default).
-- Laptop footprint: one flat footprint the size of my laptop, about 32 x 22 cm (default), lying on the desk. Starts on the left side of the desk, not the centre. Draggable the same way as the lamp.
-- Lux reading: the average illuminance inside the laptop footprint, as a light-coloured number lying on or just above the footprint, readable from the seat, text about 3 cm tall (default).
-- Light on the desk: a heatmap of illuminance over the whole desk surface, one contour line where the light equals the target, and the area below the target marked with a distinct light colour (default: light amber), never by darkening, since dark content turns transparent on the additive display.
-- Standard button: one large flat button, about 8 x 8 cm (default), on the front-right corner of the desk, opposite the laptop and clear of the lit area.
-- Head: a sphere about 20 cm across at the camera position, invisible, used only to block light. Its shadow on the desk is drawn in its own distinct light colour (default: light violet), not darkened.
+- My room has one room: the desk and the bed. Nothing else.
+- Desk: 101 x 86 cm, top 75 cm above the floor, in the darker right corner of the room, about 230 cm sideways from the point under the ceiling light.
+- Ceiling light: an LED module in the middle of a 21-inch ceiling fan, 1000 lm (default), downward hemisphere of about 180°, 200 cm above the desk top (275 cm above the floor), directly above the bed. Fixed.
+- Study lamp: my own study lamp, 8 W, flat LED head facing down, fitted to a phone reading at full brightness (310 lx at 36 cm), not a spec. That is 40 cd downward (125.7 lm over the beam). Head 36 cm above the desk. Downward beam about 120° wide (default; the real width is not known). It sits at the far right end of the desk. Draggable across the desk. The only light I can move.
+- Bed: the edge facing the desk is about 120 to 140 cm from the desk (counted in steps, not measured; use 130 cm). Mattress top 35 cm above the floor. Directly under the ceiling light. Size about 90 x 200 cm (default, single bed).
+- Bed reading spot: where I sit leaning against the wall with the book flat on my lap. Exact place on the bed not decided: at the wall end of the bed, about 30 x 25 cm (default, an open book), flat and facing up, centred about 85 cm from the point under the ceiling light (default, light over the bed centre). Model reading there: about 23 lx.
+- Laptop footprint: 36 x 25.6 cm (ASUS TUF A15), on the left side of the desk, draggable.
+- Gamepad marker: by the study lamp on the right of the desk, about 15 x 10 cm (default). No target.
+- Bed copy: a small reading on the desk next to the gamepad, "Bed: .. lx" style, lying on the desk like the laptop number, text about 3 cm tall (default). It stays on the desk, never stuck to my view.
+- Standard button: as in the desk brief, the front-right corner of the desk, about 8 x 8 cm.
 
 ## Hands and input
-- Drag the desk lamp: pinch and drag to move it across the desk. The light, contour and number update live.
-- Toggle the desk lamp: a short pinch on the lamp, released without moving it, turns it on or off. A pinch that moves more than about 2 cm (default) is a drag and does not toggle. If this proves unreliable in the preview, fall back to: pinching the lamp's shade toggles, pinching and dragging the lamp base moves it (still no second button).
-- Drag the laptop footprint: pinch and drag, same as the lamp.
-- Standard button: one pinch moves to the next standard in a fixed order, then loops back: Home minimum, 300 lx (SNI 6197:2011) → Reading and screen work, 500 lx (EN 12464-1:2021, Table 34 row 34.2) → back to 300.
-- Head shadow: walk or lean (WASD, Q/E) between the desk lamp and the footprint.
+- Drag the study lamp: pinch and drag across the desk. All readings update live: the laptop, the gamepad, the bed copy and the bed itself.
+- Toggle the study lamp: short pinch on the lamp, as in the desk brief.
+- Drag the laptop footprint: as in the desk brief.
+- Standard button: one pinch switches the target between 300 lx (SNI 6197:2011) and 500 lx (EN 12464-1:2021, row 34.2). The same target applies to the laptop and the bed.
+- Walking: I move between the desk and the bed by walking (WASD, Q/E in the preview). There is no mode switch and no second view.
 - Targets are big and highlight when aimed at.
 - Voice: none.
 
 ## When things show
-- Lens opens with the desk lamp off: the first thing I see is the ceiling light alone, about 15 to 20 lux, with the whole desk below target. Starting target: 300 lx (default).
-- Active standard: shown by the desk itself (the contour line and the light amber area move), not by a label in view all the time. The button may briefly show the standard's name and lux value for about 2 seconds (default) after a pinch, then fade.
-- Lux number: always shown on the footprint while it's on the desk, since it is the core reading.
-- "Estimate, not a measurement" note: shows with the first reading, then fades after a few seconds (default).
-- If something needs attention out of view: none.
+- All spots exist at the same time, each with its own reading.
+- Near a spot (within about 1.2 m of it, default): it shows the detail, the light map on its surface, the contour at the target and the area below target in light amber, never darkened.
+- Away from a spot: only a short reading stays, such as "Bed .. lx", readable from across the room: about 6 cm tall (default), standing just above the spot and turning to face me (default).
+- From my chair: the laptop and gamepad readings and the bed copy are on the desk, all in view while I look at the screen. The real bed reading is behind me and out of view; the bed copy is how I see it from the chair.
+- The gamepad shows only its reading, no light map and no pass or fail.
+- Opening state: the study lamp is off, as in desk mode. Target 300 lx.
+- If something needs attention out of view: none. The bed copy covers the bed.
 
 ## Done criteria
 Each one can be checked in Lens Studio's preview.
-1. Dragging the desk lamp toward my laptop footprint raises the average lux inside it, and dragging it away lowers it. (The video moment.)
-2. With only the ceiling light on, the number sits around 15 to 20 lux and the whole desk is below the target. The Lens opens in this state, with the desk lamp off.
+
+Desk mode (kept; C2, C4 and C5 unchanged):
+1. Dragging my real study lamp toward my laptop footprint raises the average lux inside it, and dragging it away lowers it. With my lamp (fitted to my phone reading, 36 cm above the desk), the laptop stays below 300 lx even with the lamp directly over it: about 270 lx over the laptop, about 40 lx at the start, under 20 lx dragged away (model estimates).
+2. With only the ceiling light on, the laptop number sits around 8 to 13 lx and the whole desk is below the target. The Lens opens in this state, with the study lamp off.
 3. One pinch on the corner button switches the target between 300 and 500 lx, and the contour line on the desk moves with it.
-4. Leaning my head between the desk lamp and the footprint makes a coloured patch appear and the number drop.
-5. A short pinch on the desk lamp turns it on or off without moving it; a pinch-and-drag moves it without toggling.
+4. Leaning my head between the study lamp and the footprint makes a coloured patch appear and the number drop.
+5. A short pinch on the study lamp turns it on or off without moving it; a pinch-and-drag moves it without toggling.
+
+Room mode (new):
+6. When the Lens opens, three readings sit on the desk: the laptop, the gamepad and the bed copy ("Bed: … lx"). The real bed reading sits at the bed, and the bed copy shows the same number.
+7. Dragging the study lamp toward the laptop raises the laptop number and changes the gamepad number, while the bed number (copy and real) stays the same, within 1 lx, and equals the ceiling-light-only value at the bed reading spot (about 23 lx). The test checks this, so it fails if the bed ever gets lamp light. Reason: the lamp faces down and the bed sits about 60° off its axis, outside the 120° beam (default). (The video moment.)
+8. Walking up to the bed (within about 1.2 m) shows the light map and the below-target area on the bed reading spot; walking back to the desk hides it and leaves only the short bed reading. The same holds for the laptop at the desk.
+9. One pinch on the corner button changes the target for the laptop and the bed together. At the bed the whole reading spot stays below either target, so the bed's light map stays fully light amber (model: about 23 lx at the reading spot).
+
+LEAF moves the camera in code for criteria 4 and 8; it does not press WASD. I check the real walk myself in the preview.
+
+## Phone checks (not measurements the Lens makes)
+Lux meter app, phone flat and facing up. The Lens never shows these; they are here to compare against the model.
+- Desk, ceiling light only: phone 34 lx; model about 9 to 11 lx.
+- Study lamp, full brightness, 36 cm directly under the lamp head, room light off, curtain about 70% closed: phone 310 lx (157 lx dimmed). The lamp's value is fitted to this.
+- Bed, my reading spot, curtain closed, ceiling light on, around noon: study lamp off 65 lx; study lamp on at full brightness still 65 lx, because the lamp faces the laptop, not the bed.
+- Bed, a spot nearer the ceiling light, study lamp off: 119 lx.
+- The model gives about 23 lx at my reading spot (about 28 lx directly under the light), so the phone reads about 2.8 times higher at the reading spot (65 vs 23) and about 4 times higher at the spot nearer the light (119 vs about 28; that spot's exact place is not known). At the desk it is about 3 to 4 times. The model ignores light bouncing off walls and ceiling, and a phone lux app is not calibrated. I keep the model as it is and do not tune it to the phone.
 
 ## Out of scope
-- Recognizing my real lamps and desk.
+- Recognizing my real lamps, desk or bed.
+- Daylight from the window and the glow of my laptop screen (default: left out, because the model only handles small lamps at fixed spots).
 - Shadows of my hands.
-- A third standard (technical drawing, 750 lx) or the 1,000 lx upper value.
-- Later: the book standing upright against the wall at the back of the desk, with its own upright footprint and lux reading, because a lamp that lights the desk well can leave an upright page dim.
+- A third standard (750 lx) or the 1,000 lx upper value.
+
+## Next steps (not in this round)
+- Light on upright or tilted surfaces. The model only handles flat, face-up surfaces, so two spots wait for it:
+  - Reading lying down with the page held up in front of my face. This is how I read and scroll most often.
+  - The glass book shelf in line with the laptop, higher up. Target 200 lx for the upright face where the spines are: my own choice, not confirmed from the standard (a figure commonly quoted for library bookshelves in EN 12464-1:2021; table and row not checked).
+- A second lamp or a brighter lamp to buy, to see whether the desk and the bed could reach 300 lx.
 
 ## Risks and open questions
-- Desk lamp bulb, height and cone are defaults; I'll replace them after I check. The ceiling height is a rough estimate (no tape measure).
-- Telling a short pinch apart from a drag in the preview may be unreliable; fallback described under Hands and input.
-- The head shadow is a sphere, not a head outline.
-- Lux values are a simple calculation (inverse-square with cosine, point sources), not a measurement; no light bouncing off walls, so real readings will be somewhat higher.
-- Deadline: 7 December, solo, alongside another project. Get criterion 1 working first.
+- C3 at 36 cm has not been run in LEAF. My estimate says it passes only on a small patch under the lamp, about 2.5% of the desk above 300 lx. This is the first job in the build chat, before any room-mode work, so new work does not sit on top of a flaky test. The build must set the scene lamp values (125.7 lm, head 36 cm, pole and shade lowered to match) and run C3 and report how far the lamp can move before C3 stops passing. If the margin is small, C3's wording comes back to me before it is changed.
+- The study lamp's 40 cd is fitted to one phone reading; its beam width (120°) is a default. A phone lux app is uncalibrated.
+- The bed distance was counted in steps; the bed size and the reading spot's exact place are defaults.
+- At about 60° off the lamp's axis, the bed is at the edge of the default 120° beam. With a wider real beam the model could give the bed a little lamp light; my phone check says it gets none.
+- The head shadow is a sphere.
+- No bounce light, so all numbers are lower than in the real room.
+- Deadline: build done and tested by 6 Dec evening (WIB); the video is re-recorded after.
 
 ## Build notes for CLAD
 - Build for SPECS so it runs and can be demonstrated in Lens Studio's preview. No SPECS device is available.

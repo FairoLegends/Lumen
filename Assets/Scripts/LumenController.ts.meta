@@ -50,6 +50,7 @@
     lampShade: false
     lampStartsOn: false
     readout: false
+    room: false
     runSelfTest: false
     standardButton: false
     standardLux: false
@@ -73,6 +74,7 @@
       readout: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
       standardButton: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
       heatmap: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      room: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
       head: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       deskWidthCm: !<float> 120.000000
@@ -110,6 +112,7 @@
     - '// @input AssignableType_3 readout {"hint":"Lux readout UI on the footprint."}'
     - '// @input AssignableType_4 standardButton {"hint":"Standard button UI on the desk corner."}'
     - '// @input AssignableType_5 heatmap {"hint":"Heatmap on the desk top."}'
+    - '// @input AssignableType_6 room {"hint":"Room mode: gamepad, bed reading spot, bed copy, near/far switching."}'
     - '// @input SceneObject head {"hint":"Head occluder SceneObject (invisible sphere stand-in)."}'
     - '// @input SceneObject cameraObject {"hint":"Camera the head follows."}'
     - '// @ui {"widget":"group_end"}'
@@ -123,8 +126,8 @@
     - '// @ui {"widget":"group_start", "label":"Lights"}'
     - '// @input float ceilingLumens = 1000 {"hint":"Ceiling LED module flux (lm)."}'
     - '// @input float ceilingConeDeg = 180 {"hint":"Ceiling module emission cone, full angle (degrees, pointing down). 180 = downward hemisphere, >= 360 = all directions."}'
-    - '// @input float lampLumens = 600 {"hint":"Desk lamp flux (lm)."}'
-    - '// @input float lampHeightCm = 50 {"hint":"Lamp bulb height above the desk (cm)."}'
+    - '// @input float lampLumens = 125.7 {"hint":"Study lamp flux (lm). 125.7 lm over a 120 deg cone = 40 cd, fitted to a phone reading at full brightness (310 lx at 36 cm), not a spec."}'
+    - '// @input float lampHeightCm = 36 {"hint":"Lamp bulb height above the desk (cm)."}'
     - '// @input float lampConeDeg = 120 {"hint":"Lamp downward cone, full angle (degrees).", "widget":"slider", "min":30, "max":170, "step":5}'
     - '// @input bool lampStartsOn {"hint":"Lamp starts on (brief: off)."}'
     - '// @input float headDiameterCm = 20 {"hint":"Head sphere diameter (cm)."}'

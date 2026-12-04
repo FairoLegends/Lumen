@@ -5,6 +5,11 @@ import {C2InitialStateScenario} from "./C2InitialStateScenario"
 import {C3StandardButtonScenario} from "./C3StandardButtonScenario"
 import {C4HeadShadowScenario} from "./C4HeadShadowScenario"
 import {C5TapVsDragScenario} from "./C5TapVsDragScenario"
+import {C3MarginSweepScenario} from "./C3MarginSweepScenario"
+import {C6ThreeReadingsScenario} from "./C6ThreeReadingsScenario"
+import {C7BedUnaffectedScenario} from "./C7BedUnaffectedScenario"
+import {C8NearFarScenario} from "./C8NearFarScenario"
+import {C9SharedTargetScenario} from "./C9SharedTargetScenario"
 
 @component
 export class LeafIndex extends BaseScriptComponent {
@@ -15,5 +20,10 @@ export class LeafIndex extends BaseScriptComponent {
     {id: "c3-standard-button", typename: C3StandardButtonScenario.getTypeName()},
     {id: "c4-head-shadow", typename: C4HeadShadowScenario.getTypeName()},
     {id: "c5-tap-vs-drag", typename: C5TapVsDragScenario.getTypeName()},
+    {id: "c3-margin-sweep", typename: C3MarginSweepScenario.getTypeName()},
+    {id: "c6-three-readings", typename: C6ThreeReadingsScenario.getTypeName()},
+    {id: "c7-bed-unaffected", typename: C7BedUnaffectedScenario.getTypeName()},
+    {id: "c8-near-far", typename: C8NearFarScenario.getTypeName()},
+    {id: "c9-shared-target", typename: C9SharedTargetScenario.getTypeName()},
   ]
 }

@@ -11,6 +11,7 @@ import {LumenDeskDraggable} from "./LumenDeskDraggable"
 import {LumenHeatmap} from "./LumenHeatmap"
 import {LumenReadoutUI} from "./LumenReadoutUI"
 import {LumenStandardButtonUI} from "./LumenStandardButtonUI"
+import {LumenRoom} from "./LumenRoom"
 import {PointLight, Occluder, intensityCd, illuminanceAt} from "./LumenLightModel"
 
 interface Standard {
@@ -54,6 +55,9 @@ export class LumenController extends BaseScriptComponent {
   @hint("Heatmap on the desk top.")
   heatmap: LumenHeatmap
   @input
+  @hint("Room mode: gamepad, bed reading spot, bed copy, near/far switching.")
+  room: LumenRoom
+  @input
   @hint("Head occluder SceneObject (invisible sphere stand-in).")
   head: SceneObject
   @input
@@ -83,11 +87,11 @@ export class LumenController extends BaseScriptComponent {
   @hint("Ceiling module emission cone, full angle (degrees, pointing down). 180 = downward hemisphere, >= 360 = all directions.")
   ceilingConeDeg: number = 180
   @input
-  @hint("Desk lamp flux (lm).")
-  lampLumens: number = 600
+  @hint("Study lamp flux (lm). 125.7 lm over a 120 deg cone = 40 cd, fitted to a phone reading at full brightness (310 lx at 36 cm), not a spec.")
+  lampLumens: number = 125.7
   @input
   @hint("Lamp bulb height above the desk (cm).")
-  lampHeightCm: number = 50
+  lampHeightCm: number = 36
   @input
   @hint("Lamp downward cone, full angle (degrees).")
   @widget(new SliderWidget(30, 170, 5))
@@ -179,6 +183,10 @@ export class LumenController extends BaseScriptComponent {
   get maxDeskLux(): number {
     return this._maxDeskLux
   }
+  /** room-mode module, for LEAF */
+  get roomModule(): LumenRoom {
+    return this.room
+  }
   get readoutText(): string {
     return this.readout.displayedText
   }
@@ -245,6 +253,7 @@ export class LumenController extends BaseScriptComponent {
       this.shadeMat = rmv.mainMaterial.clone()
       rmv.mainMaterial = this.shadeMat
     }
+    if (this.room) this.room.init(this.footprint)
     this.applyLampVisual()
     this.recompute()
     if (this.runSelfTest) this.selfTest()
@@ -345,6 +354,7 @@ export class LumenController extends BaseScriptComponent {
 
     this.heatmap.paint(this.lux, this.blocked, target)
     this.readout.setLux(this._averageLux)
+    if (this.room) this.room.recompute(lights, I, occ, target, this._averageLux)
     if (!this.noteShown) {
       this.noteShown = true
       this.readout.showEstimateNote()

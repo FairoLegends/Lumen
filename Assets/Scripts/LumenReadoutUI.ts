@@ -5,6 +5,11 @@
  * Public API: setLux(n), showEstimateNote(). Holds no lighting state.
  */
 
+/** "270 lx" above 100, "23.1 lx" below; shared by every reading so copies match exactly. */
+export function formatLux(n: number): string {
+  return (n >= 100 ? Math.round(n).toString() : n.toFixed(1)) + " lx"
+}
+
 @component
 export class LumenReadoutUI extends BaseScriptComponent {
   @ui.label('<span style="color: #60A5FA;">LumenReadoutUI – lux number + estimate note</span>')
@@ -19,6 +24,10 @@ export class LumenReadoutUI extends BaseScriptComponent {
   @hint("Lux number colour — keep light, the display is additive.")
   @widget(new ColorWidget())
   luxColor: vec3 = new vec3(0.95, 1.0, 1.0)
+
+  @input
+  @hint("Text placed before the number, e.g. \"Bed: \". Empty for the laptop.")
+  prefix: string = ""
 
   @input
   @hint("Text of the disclaimer note shown with the first reading.")
@@ -64,8 +73,7 @@ export class LumenReadoutUI extends BaseScriptComponent {
   }
 
   setLux(n: number) {
-    const s = n >= 100 ? Math.round(n).toString() : n.toFixed(1)
-    this._shown = s + " lx"
+    this._shown = this.prefix + formatLux(n)
     this.luxText.text = this._shown
   }
 
