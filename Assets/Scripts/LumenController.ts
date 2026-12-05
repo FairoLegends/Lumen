@@ -219,6 +219,27 @@ export class LumenController extends BaseScriptComponent {
   moveFootprintTo(x: number, z: number) {
     this.footprintDrag.setDeskPosition(x, z)
   }
+  // Half-size of the selected lamp's whole shape, plus 1 cm, measured from the scene:
+  // Taff head 30 x 7.6 cm (half 15 / 5.6), Sakura 15 x 15 (7.5), Mushroom dome 20.6 (10.3).
+  private lampMarginX = 16
+  private lampMarginZ = 6.6
+  /** lamp picker: keep the selected lamp's whole shape on the desk, then pull it back inside. */
+  setLampMargins(marginX: number, marginZ: number) {
+    this.lampMarginX = marginX
+    this.lampMarginZ = marginZ
+    this.applyLampBounds()
+    const p = this.lampDrag.getTransform().getWorldPosition()
+    this.lampDrag.setDeskPosition(p.x, p.z) // setDeskPosition clamps to the new bounds
+    this.recompute()
+  }
+  private applyLampBounds() {
+    const d = this.desk.getTransform().getWorldPosition()
+    const hw = this.deskWidthCm / 2
+    const hd = this.deskDepthCm / 2
+    const mx = this.lampMarginX
+    const mz = this.lampMarginZ
+    this.lampDrag.configure(d.y, d.x - hw + mx, d.x + hw - mx, d.z - hd + mz, d.z + hd - mz)
+  }
   /** lamp picker: set the selected lamp's values (lumens, full cone deg, source height cm). */
   applyLamp(lumens: number, coneDeg: number, heightCm: number) {
     this.lampLumens = lumens
@@ -250,8 +271,9 @@ export class LumenController extends BaseScriptComponent {
     const d = this.desk.getTransform().getWorldPosition()
     const hw = this.deskWidthCm / 2
     const hd = this.deskDepthCm / 2
-    // lamp base footprint ~ 14cm; keep the lamp base on the desk
-    this.lampDrag.configure(d.y, d.x - hw + 7, d.x + hw - 7, d.z - hd + 7, d.z + hd - 7)
+    // keep the whole lamp (base AND head) on the desk; the margin per side is set per lamp
+    // by setLampMargins() from the picker. Default = the Taff's half-size plus 1 cm.
+    this.applyLampBounds()
     const fw = this.footprintSizeCm.x / 2
     const fd = this.footprintSizeCm.y / 2
     this.footprintDrag.configure(d.y, d.x - hw + fw, d.x + hw - fw, d.z - hd + fd, d.z + hd - fd)

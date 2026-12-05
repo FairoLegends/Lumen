@@ -20,6 +20,9 @@ export interface LampDef {
   coneDeg: number
   heightCm: number
   estimated: boolean
+  /** half-size of the whole lamp shape + 1 cm, so drag keeps it on the desk (x = side to side, z = front to back) */
+  marginX: number
+  marginZ: number
 }
 
 @component
@@ -99,9 +102,9 @@ export class LumenLampPicker extends BaseScriptComponent {
   // absorbs light and spreads the rest around the room, and the Mushroom's dome throws a
   // lot sideways. Not manufacturer specs. Faiq chose 200 lm and 300 lm on 4 Dec 2026.
   readonly lamps: LampDef[] = [
-    {key: "taff", name: "Taff T302", lumens: 125.7, coneDeg: 120, heightCm: 36, estimated: false},
-    {key: "sakura", name: "Sakura Craf21", lumens: 200, coneDeg: 360, heightCm: 10, estimated: true},
-    {key: "mushroom", name: "Mushroom lamp", lumens: 300, coneDeg: 180, heightCm: 25, estimated: true},
+    {key: "taff", name: "Taff T302", lumens: 125.7, coneDeg: 120, heightCm: 36, estimated: false, marginX: 16, marginZ: 6.6},
+    {key: "sakura", name: "Sakura Craf21", lumens: 200, coneDeg: 360, heightCm: 10, estimated: true, marginX: 8.5, marginZ: 8.5},
+    {key: "mushroom", name: "Mushroom lamp", lumens: 300, coneDeg: 180, heightCm: 25, estimated: true, marginX: 11.3, marginZ: 11.3},
   ]
 
   private _index = 0
@@ -241,6 +244,7 @@ export class LumenLampPicker extends BaseScriptComponent {
     this.applyShapes()
     if (this.controller) {
       this.controller.applyLamp(d.lumens, d.coneDeg, d.heightCm)
+      this.controller.setLampMargins(d.marginX, d.marginZ)
       if (turnOn) this.controller.setLampOn(true)
     }
     this.refreshBubbleLabels()
