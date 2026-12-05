@@ -2,17 +2,24 @@
 status: approved
 ---
 
-# Design brief: Lumen (room mode, revision 2)
+# Design brief: Lumen (room mode + lamp picker, revision 3)
 
-<!-- Revision of the approved desk brief after the live review (3 Dec 2026). The approved desk brief is kept unchanged in devpost/design-brief-v1-desk.md. Values I didn't choose are marked (default). -->
+<!-- Revision of the approved room-mode brief (4 Dec 2026). The approved desk brief is kept unchanged in devpost/design-brief-v1-desk.md and the approved room-mode brief in devpost/design-brief-v2-room.md. The only new thing is the lamp picker. Values I didn't choose are marked (default). -->
 
-## What changed since the desk brief
+## What changed in revision 3 (lamp picker)
+- At the live review, the broad use case was "someone buying a lamp or furniture and wanting to see how it renders in their place". So I'm adding a lamp picker: I switch my desk lamp between three lamps with different shapes and different light, and watch the readings change.
+- What I want to show is which lamp actually helps my desk, not just which one looks nice, because the decorative lamps spread their light around the room instead of onto the work surface.
+- Everything else in the room-mode brief stays as it is.
+
+## What changed in revision 2 (room mode)
 - The live review said one desk and one lamp purchase is too narrow. This round covers my whole room: the desk and the bed.
 - The desk lamp is not a lamp I would buy. It is my own study lamp, with values fitted to a phone reading.
 - Desk mode stays, with my real measurements, and criterion 1 now states the real result with my lamp.
 
 ## The one spatial moment
 I'm at my desk playing a game, with an agent running in the background. Without looking away from the screen, I see three numbers on the desk: my laptop, my gamepad, and a small copy of my bed's reading next to the gamepad ("Bed: .."). I move my study lamp. When it comes near the laptop, the laptop number goes up and the gamepad number changes, while the bed number stays where it is. One lamp can't cover the room. My room only has the ceiling light and this one lamp, and that's why my eyes get tired at this desk.
+
+The lamp picker: I'm sitting at my desk. I open the picker and switch between the three lamps. Each lamp has a different shape, and the light on the desk changes with it: the number at the laptop and the amber below-target area change as I switch. It shows which lamp actually helps my desk, not just which one looks nice.
 
 ## Why it belongs on glasses
 - Uses: draws in the world (the readings sit on the laptop, the gamepad and the bed, and the light map lies on each surface at real size); leaves your body free (I keep playing, both hands on the gamepad).
@@ -30,6 +37,17 @@ I'm at my desk playing a game, with an agent running in the background. Without 
 - Study lamp: my own study lamp, 8 W, flat LED head facing down, fitted to a phone reading at full brightness (310 lx at 36 cm), not a spec. That is 40 cd downward (125.7 lm over the beam). Head 36 cm above the desk. Downward beam about 120° wide (default; the real width is not known). It sits at the far right end of the desk. Draggable across the desk. The only light I can move.
 - Bed: the edge facing the desk is about 120 to 140 cm from the desk (counted in steps, not measured; use 130 cm). Mattress top 35 cm above the floor. Directly under the ceiling light. Size about 90 x 200 cm (default, single bed).
 - Bed reading spot: where I sit leaning against the wall with the book flat on my lap. Exact place on the bed not decided: at the wall end of the bed, about 30 x 25 cm (default, an open book), flat and facing up, centred about 85 cm from the point under the ceiling light (default, light over the bed centre). Model reading there: about 23 lx.
+- Lamp picker, three lamps. The selected lamp drives the light model's lumens, beam and source height. The light model itself is unchanged; it already handles a downward cone and all directions.
+
+  | Lamp | Shape | Lumens | Beam | Light source height above desk |
+  |---|---|---|---|---|
+  | Taff T302 (my study lamp, the default) | flat LED head facing down | 125.7, fitted to my phone reading | 120° down (default) | 36 cm |
+  | Sakura Craf21 | Japanese paper box lamp, a tall rounded box | 700, estimated from watts | all directions | about 10 cm (box centre) |
+  | Mushroom lamp | a dome on a stem | 560, estimated from watts | down and sideways, about 180° | about 25 cm (dome underside) |
+
+  - Sakura 10 W and Mushroom 8 W, from their Shopee listings. Neither listing gives lumens. Lumens = watts x about 70 lm/W, a mid-range guess for LEDs, not measured and not from the seller. Everywhere these appear (the picker, this brief, the LEAF results) they are labelled "estimated from watts at about 70 lm/W, not a manufacturer spec".
+  - Shapes are simple primitives in light colours, no brands or logos. The lamp's base and drag behaviour stay the same for all three.
+- Picker bubble: above the lamp, about 15 to 20 cm above the lamp head and a little toward my chair, so it covers the wall behind the lamp, not the desk. Never on the left of the lamp, where the laptop and its reading are. About 22 cm wide in total: the selected lamp in a centre circle about 10 cm across with its name above it, about 3 cm tall (the same as the lux readings); the other two lamps in small circles about 6 cm across, left and right; left and right arrows about 5 cm, easy to pinch. Light coloured. It stays in place above the desk and turns to face me; it does not follow my head.
 - Laptop footprint: 36 x 25.6 cm (ASUS TUF A15), on the left side of the desk, draggable.
 - Gamepad marker: by the study lamp on the right of the desk, about 15 x 10 cm (default). No target.
 - Bed copy: a small reading on the desk next to the gamepad, "Bed: .. lx" style, lying on the desk like the laptop number, text about 3 cm tall (default). It stays on the desk, never stuck to my view.
@@ -44,7 +62,11 @@ Visual only, added after the build because I asked: "the lamp should look like t
 
 ## Hands and input
 - Drag the study lamp: pinch and drag across the desk. All readings update live: the laptop, the gamepad, the bed copy and the bed itself.
-- Toggle the study lamp: short pinch on the lamp, as in the desk brief.
+- Toggle the lamp: short pinch on the lamp's base, as in the desk brief.
+- Open the picker: short pinch on the lamp's shade or head. Opening it turns the lamp on if it was off, because the picker is there to compare light.
+- Drag the lamp: pinch and drag from either the base or the shade. Dragging never toggles and never opens the picker.
+- In the picker: pinch the left or right arrow, or a small circle, to select that lamp. The selected lamp's shape replaces the old one, it comes on at full brightness, and every reading updates live.
+- Close the picker: pinch outside it, or tap the shade again.
 - Drag the laptop footprint: as in the desk brief.
 - Standard button: one pinch switches the target between 300 lx (SNI 6197:2011) and 500 lx (EN 12464-1:2021, row 34.2). The same target applies to the laptop and the bed.
 - Walking: I move between the desk and the bed by walking (WASD, Q/E in the preview). There is no mode switch and no second view.
@@ -57,7 +79,8 @@ Visual only, added after the build because I asked: "the lamp should look like t
 - Away from a spot: only a short reading stays, such as "Bed .. lx", readable from across the room: about 6 cm tall (default), standing just above the spot and turning to face me (default).
 - From my chair: the laptop and gamepad readings and the bed copy are on the desk, all in view while I look at the screen. The real bed reading is behind me and out of view; the bed copy is how I see it from the chair.
 - The gamepad shows only its reading, no light map and no pass or fail.
-- Opening state: the study lamp is off, as in desk mode. Target 300 lx.
+- Opening state: the study lamp is off, as in desk mode. The Taff is selected and the picker is closed. Target 300 lx.
+- Picker: shows when I tap the shade, hides when I pinch outside it or tap the shade again.
 - If something needs attention out of view: none. The bed copy covers the bed.
 
 ## Done criteria
@@ -75,6 +98,15 @@ Room mode (new):
 7. Dragging the study lamp toward the laptop raises the laptop number and changes the gamepad number, while the bed number (copy and real) stays the same, within 1 lx, and equals the ceiling-light-only value at the bed reading spot (about 23 lx). The test checks this, so it fails if the bed ever gets lamp light. Reason: the lamp faces down and the bed sits about 60° off its axis, outside the 120° beam (default). (The video moment.)
 8. Walking up to the bed (within about 1.2 m) shows the light map and the below-target area on the bed reading spot; walking back to the desk hides it and leaves only the short bed reading. The same holds for the laptop at the desk.
 9. One pinch on the corner button changes the target for the laptop and the bed together. At the bed the whole reading spot stays below either target, so the bed's light map stays fully light amber (model: about 23 lx at the reading spot).
+
+Lamp picker (new):
+10. Tapping the shade once opens the bubble and does not turn the lamp off. Tapping the base once toggles the lamp on or off and does not open the bubble.
+11. Selecting each lamp shows its own shape (the flat head, the paper box, the dome) and hides the other two.
+12. With the lamp at the same position, the laptop reading is different for each of the three lamps, and each one equals what the model gives for that lamp's lumens, beam and height. The test logs all three readings, so it checks the numbers are right, not only that they changed.
+
+C5 and C10 test the same base tap: in both, the tap lands on the lamp's base, never the shade, and each scenario starts with the picker closed so neither one depends on the other's state.
+
+C1 to C9 run with the Taff selected, so the picker can't change their values by accident, and they must give the same values as in the room-mode build.
 
 LEAF moves the camera in code for criteria 4 and 8; it does not press WASD. I check the real walk myself in the preview.
 
@@ -96,7 +128,7 @@ Lux meter app, phone flat and facing up. The Lens never shows these; they are he
 - Light on upright or tilted surfaces. The model only handles flat, face-up surfaces, so two spots wait for it:
   - Reading lying down with the page held up in front of my face. This is how I read and scroll most often.
   - The glass book shelf in line with the laptop, higher up. Target 200 lx for the upright face where the spines are: my own choice, not confirmed from the standard (a figure commonly quoted for library bookshelves in EN 12464-1:2021; table and row not checked).
-- A second lamp or a brighter lamp to buy, to see whether the desk and the bed could reach 300 lx.
+- A second lamp, to see whether the desk and the bed could both reach 300 lx.
 - Daylight through the window and a day/night change that would change the readings, needs phone measurements first, out of scope now.
 
 ## Risks and open questions
@@ -105,6 +137,8 @@ Lux meter app, phone flat and facing up. The Lens never shows these; they are he
 - The bed distance was counted in steps; the bed size and the reading spot's exact place are defaults.
 - At about 60° off the lamp's axis, the bed is at the edge of the default 120° beam. With a wider real beam the model could give the bed a little lamp light; my phone check says it gets none.
 - The head shadow is a sphere.
+- The Sakura and Mushroom lumens are estimated from watts at about 70 lm/W, not specs. They are decorative bedside lamps with paper or dome shades, so the real ones are probably dimmer than this estimate. The Sakura's paper shade also absorbs some light, which the model does not account for. Their beams and heights are estimates too.
+- The picker must not change C1 to C9: they run with the Taff selected and must give the same values as before.
 - No bounce light, so all numbers are lower than in the real room.
 - Deadline: build done and tested by 6 Dec evening (WIB); the video is re-recorded after.
 

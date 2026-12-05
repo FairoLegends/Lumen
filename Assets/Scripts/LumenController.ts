@@ -219,6 +219,18 @@ export class LumenController extends BaseScriptComponent {
   moveFootprintTo(x: number, z: number) {
     this.footprintDrag.setDeskPosition(x, z)
   }
+  /** lamp picker: set the selected lamp's values (lumens, full cone deg, source height cm). */
+  applyLamp(lumens: number, coneDeg: number, heightCm: number) {
+    this.lampLumens = lumens
+    this.lampConeDeg = coneDeg
+    this.lampHeightCm = heightCm
+    if (this.debugLog) print("[Lumen] lamp values " + lumens + " lm, " + coneDeg + " deg, " + heightCm + " cm")
+    this.recompute()
+  }
+  /** recompute all readings (e.g. after the lamp is moved by its shade handle) */
+  refresh() {
+    this.recompute()
+  }
 
   onAwake() {
     this._lampOn = this.lampStartsOn
@@ -227,6 +239,11 @@ export class LumenController extends BaseScriptComponent {
 
   private deskY(): number {
     return this.desk.getTransform().getWorldPosition().y
+  }
+
+  /** world Y of the desk top, read-only, for UI that wants a fixed height above the desk. */
+  get deskTopY(): number {
+    return this.deskY()
   }
 
   private start() {

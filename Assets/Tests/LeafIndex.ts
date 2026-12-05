@@ -10,6 +10,9 @@ import {C6ThreeReadingsScenario} from "./C6ThreeReadingsScenario"
 import {C7BedUnaffectedScenario} from "./C7BedUnaffectedScenario"
 import {C8NearFarScenario} from "./C8NearFarScenario"
 import {C9SharedTargetScenario} from "./C9SharedTargetScenario"
+import {C10ShadeVsBaseScenario} from "./C10ShadeVsBaseScenario"
+import {C11LampShapesScenario} from "./C11LampShapesScenario"
+import {C12LampReadingsScenario} from "./C12LampReadingsScenario"
 
 @component
 export class LeafIndex extends BaseScriptComponent {
@@ -25,5 +28,8 @@ export class LeafIndex extends BaseScriptComponent {
     {id: "c7-bed-unaffected", typename: C7BedUnaffectedScenario.getTypeName()},
     {id: "c8-near-far", typename: C8NearFarScenario.getTypeName()},
     {id: "c9-shared-target", typename: C9SharedTargetScenario.getTypeName()},
+    {id: "c10-shade-vs-base", typename: C10ShadeVsBaseScenario.getTypeName()},
+    {id: "c11-lamp-shapes", typename: C11LampShapesScenario.getTypeName()},
+    {id: "c12-lamp-readings", typename: C12LampReadingsScenario.getTypeName()},
   ]
 }

@@ -5,7 +5,7 @@
     - !<own> 0005641c-028d-459a-0000-000000014b4d
     - !<own> f5d74682-203a-4970-81ea-9fa7b88c96bb
     - !<own> 28dd08de-97ca-4749-9e18-aeb5e07870ea
-    - !<own> b82efcd2-2483-48bd-85db-6a225f3665d0
+    - !<own> 8a394098-2c2a-4952-b8b4-8e3bb2a0b39e
   layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
     userLayers:
       - id: 1
@@ -236,6 +236,21 @@
     - !<own> 7037a633-4899-4f2e-bc97-2e3f35395687
   Components:
     []
+- !<SceneObject/0514b817-b628-4f02-9a15-b1d2ee6cb827>
+  PrefabRemaps:
+    []
+  Name: MushroomDomeCap
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 24.500000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 20.000000, y: 7.000000, z: 20.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ca529b74-62ef-4f51-bc5c-17c3b60b8701
 - !<SceneObject/052b8709-3290-4765-869b-a43fee99cb12>
   PrefabRemaps:
     []
@@ -251,6 +266,26 @@
     []
   Components:
     []
+- !<RenderMeshVisual/062a98a8-872c-4ccf-a8b2-9e0427a80084>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 38320798-956b-44a4-972b-be107adc845a
+  Mesh: !<reference> 2c2c6823-f992-4745-a23f-5a0b7c3db76b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<RenderMeshVisual/0821bb09-3ddf-40d4-aa35-b618d39aed0d>
   PrefabRemaps:
     []
@@ -371,6 +406,21 @@
     []
   Components:
     []
+- !<SceneObject/08f70b45-1515-41fd-a285-44e41ab5b8fa>
+  PrefabRemaps:
+    []
+  Name: SakuraPaperRight
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.200000, y: 11.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.300000, y: 18.600000, z: 12.800000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9372ebb6-1ba5-438d-85ca-6a06cd5ec13d
 - !<SceneObject/0911db7e-7b90-4790-bab3-9ac99e936696>
   PrefabRemaps:
     []
@@ -592,6 +642,21 @@
   ScriptTypes:
     "":
       {}
+- !<SceneObject/121d7686-36da-4ff4-88dc-b960b2055f46>
+  PrefabRemaps:
+    []
+  Name: SakuraBarBackY7
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 7.500000, z: -6.450000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 12.800000, y: 0.400000, z: 0.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d10c3678-584c-42a1-a13f-bba58435dcd2
 - !<SceneObject/126f3577-bc27-4a20-8d6e-a511bc459c49>
   PrefabRemaps:
     []
@@ -745,6 +810,21 @@
     []
   Components:
     - !<own> 2b784945-42fa-443a-81da-478d9924a78a
+- !<SceneObject/1c618f5b-e475-46ba-8be1-37887f4510cf>
+  PrefabRemaps:
+    []
+  Name: SakuraPaperLeft
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -6.200000, y: 11.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.300000, y: 18.600000, z: 12.800000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3b8f2d1d-1834-4c24-90d4-ba545e7d95af
 - !<ScriptComponent/1e597c94-4051-4763-a3ec-c2c3db6269dc>
   PrefabRemaps:
     []
@@ -755,6 +835,8 @@
     moveThresholdCm: true
     colliderSize: true
     colliderCenter: true
+    moveTarget: true
+    zoneName: true
   ScriptTypesDefault:
     {}
   ScriptInputs:
@@ -762,6 +844,8 @@
       moveThresholdCm: !<float> 2.000000
       colliderSize: !<Vec3> {x: 12.000000, y: 10.000000, z: 12.000000}
       colliderCenter: !<Vec3> {x: 0.000000, y: 5.000000, z: 0.000000}
+      moveTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      zoneName: GrabZone
   ScriptTypes:
     "":
       {}
@@ -850,6 +934,41 @@
   Materials:
     - !<reference> e1280e6a-48fc-4554-a0b6-0f7c851793f1
   Mesh: !<reference> 2c2c6823-f992-4745-a23f-5a0b7c3db76b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/2164034a-8032-4fc3-bae2-ddf8730fe744>
+  PrefabRemaps:
+    []
+  Name: SakuraBarRightY7
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.450000, y: 7.500000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.200000, y: 0.400000, z: 12.800000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7d11fa56-71f9-4fd9-ba47-ccaf76ee4e96
+- !<RenderMeshVisual/22c6610e-85ac-4fcb-889e-e7ac12e4112f>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
   Skin: !<reference> 00000000-0000-0000-0000-000000000000
   BlendShapesEnabled: true
   BlendNormals: false
@@ -945,6 +1064,26 @@
     []
   Components:
     - !<own> 780104f1-d14e-477c-b816-7d77c9ae866e
+- !<RenderMeshVisual/26e5479e-b5aa-41a2-9b15-b97d14a2ffb6>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 38320798-956b-44a4-972b-be107adc845a
+  Mesh: !<reference> 2c2c6823-f992-4745-a23f-5a0b7c3db76b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<ScriptComponent/275aeb4d-77ac-4b1b-811e-907652542110>
   PrefabRemaps:
     []
@@ -1008,6 +1147,7 @@
   Components:
     - !<own> 8f4f73cf-5a0c-40a2-b8f3-f83a5a9369b7
     - !<own> 93a6c251-5464-4f36-afcd-bede59be2502
+    - !<own> 9c9bdc61-d024-4639-b361-15c7d5fe84ca
 - !<Skin/28e05826-1521-46fa-a54c-80f2957ec80c>
   PrefabRemaps:
     []
@@ -1153,6 +1293,27 @@
     []
   Components:
     - !<own> 3e5a997b-80f3-4e16-91e1-aa467f4af48f
+- !<SceneObject/2d521ec9-1862-4a4f-8705-a5867f431eea>
+  PrefabRemaps:
+    []
+  Name: "MushroomShape (dome on a stem, stand-in)"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> bb471b16-ee55-46ae-9e71-088bf74d940f
+    - !<own> 7e0d6df4-66e3-4ca9-bbda-9cb4b0e6ecf7
+    - !<own> 37301631-9dc0-4024-adbb-b54c7accd5c9
+    - !<own> 8e6640db-9f2a-4828-b135-70b4d3a8af3d
+    - !<own> 0514b817-b628-4f02-9a15-b1d2ee6cb827
+    - !<own> b0a17bd0-f2d7-4bbc-91a1-795905511c23
+    - !<own> df6c0495-8cf7-4b8b-b576-46ac19a923c3
+  Components:
+    []
 - !<ScriptComponent/2d7ab31b-6082-4837-9132-9939d34eb705>
   PrefabRemaps:
     []
@@ -1206,6 +1367,41 @@
     []
   Components:
     - !<own> 3b3a4216-3b63-454b-bf75-850277058a32
+- !<SceneObject/2f924890-779c-4b0a-9b1a-9d08ff87a28c>
+  PrefabRemaps:
+    []
+  Name: SakuraBarRightY14
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.450000, y: 14.500000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.200000, y: 0.400000, z: 12.800000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ac66878c-ec8d-4b95-a617-585334348c65
+- !<RenderMeshVisual/2fc0dda8-0784-4f60-8136-f71b83206ea3>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/2fce2c47-331f-4d22-a28f-4bae3a4a10e1>
   PrefabRemaps:
     []
@@ -1221,6 +1417,21 @@
     []
   Components:
     - !<own> 578363a3-aa55-45ab-867f-a7f3c6dddfeb
+- !<SceneObject/3006c406-c915-4786-8a2b-f7acbe31d764>
+  PrefabRemaps:
+    []
+  Name: SakuraBarFrontY7
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 7.500000, z: 6.450000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 12.800000, y: 0.400000, z: 0.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3502c353-a343-41e6-a95b-bfcf76963f5c
 - !<RenderMeshVisual/311a725e-8dfe-44bd-b59b-00bcd54f7f9d>
   PrefabRemaps:
     []
@@ -1236,6 +1447,26 @@
   Materials:
     - !<reference> dbc8a7ee-08eb-4130-b50a-fe5cceda6e65
   Mesh: !<reference> 2c2c6823-f992-4745-a23f-5a0b7c3db76b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/31551986-e571-4d03-96e8-99a406a36ad6>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 22352ea2-976b-41d2-aec4-2d78cb028af2
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
   Skin: !<reference> 00000000-0000-0000-0000-000000000000
   BlendShapesEnabled: true
   BlendNormals: false
@@ -1361,6 +1592,26 @@
     []
   Components:
     - !<own> bcc686ab-94af-4d34-b655-230c2f06e0e5
+- !<RenderMeshVisual/340cd2b0-fe3d-452c-b552-421c0213e578>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<RenderMeshVisual/34efc447-f5fa-4b23-a0c3-78ff2c3fc87b>
   PrefabRemaps:
     []
@@ -1381,6 +1632,41 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<RenderMeshVisual/3502c353-a343-41e6-a95b-bfcf76963f5c>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/35195bc8-0d20-456d-a6a6-95278b0932eb>
+  PrefabRemaps:
+    []
+  Name: SakuraRimTopBack
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 20.400000, z: -6.400000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 14.000000, y: 1.200000, z: 1.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 990678c6-41e6-4d24-80b9-1756effd42a2
 - !<RenderMeshVisual/35501b69-b651-41e6-9b64-72a252df8105>
   PrefabRemaps:
     []
@@ -1417,6 +1703,21 @@
     - !<own> cec12eef-3a06-4b4a-b0ba-3de212ca34dc
   Components:
     []
+- !<SceneObject/37301631-9dc0-4024-adbb-b54c7accd5c9>
+  PrefabRemaps:
+    []
+  Name: MushroomStemFlareMid
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 3.750000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 3.000000, y: 1.500000, z: 3.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 062a98a8-872c-4ccf-a8b2-9e0427a80084
 - !<SceneObject/38562bff-09c5-4232-bff1-7ea62a1e7ec5>
   PrefabRemaps:
     []
@@ -1517,6 +1818,26 @@
     - !<own> 54130007-65c1-48d3-b9df-0866d8112e01
   Components:
     []
+- !<RenderMeshVisual/3b8f2d1d-1834-4c24-90d4-ba545e7d95af>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 22352ea2-976b-41d2-aec4-2d78cb028af2
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<RenderMeshVisual/3cd31c11-a6cd-4f29-af2c-b7f47a929254>
   PrefabRemaps:
     []
@@ -1650,6 +1971,26 @@
     []
   Components:
     - !<own> 213c7e38-32be-4ba8-ac5c-7baeb2e50827
+- !<RenderMeshVisual/437e3d7e-28eb-4b53-bae8-245fce1361d3>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0591ceee-054c-484d-8929-adbbfb21e165
+  Mesh: !<reference> 2c2c6823-f992-4745-a23f-5a0b7c3db76b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/44097eaf-01da-45fb-8973-3bd8172618de>
   PrefabRemaps:
     []
@@ -1665,6 +2006,21 @@
     []
   Components:
     []
+- !<SceneObject/443dd157-0636-4ff9-a15c-951c9b5cd73a>
+  PrefabRemaps:
+    []
+  Name: SakuraRimTopRight
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.400000, y: 20.400000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.200000, y: 1.200000, z: 14.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b20e90fa-fc32-41aa-8210-f7a17ef7a9c0
 - !<SceneObject/454e1ccc-b031-4b18-9bbf-93034efb4d04>
   PrefabRemaps:
     []
@@ -1695,6 +2051,26 @@
     - !<own> 9eeb9f24-5cbc-47c2-83e9-12feb9eb69a6
   Components:
     []
+- !<RenderMeshVisual/46d2f82a-fe57-4775-b77f-f7cde56f0cb4>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/46ea93d6-d161-4453-9064-6ac11e1d6523>
   PrefabRemaps:
     []
@@ -1766,7 +2142,7 @@
   TouchHandler: !<reference> 00000000-0000-0000-0000-000000000000
   EnableRichText: false
   SizeToFit: false
-  FontSize: 800.000000
+  FontSize: 34.000000
   FontSource: !<reference> 00000000-0000-0000-0000-000000000000
   PreferredStyle: Regular
   LayoutRect:
@@ -1832,6 +2208,56 @@
     CapitalizationOverride: None
   DepthTest: false
   TwoSided: false
+- !<SceneObject/482a22e3-a5fe-4a33-8748-ad8b49e02e71>
+  PrefabRemaps:
+    []
+  Name: SakuraBarLeftY7
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -6.450000, y: 7.500000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.200000, y: 0.400000, z: 12.800000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 54868a31-aeae-457e-8ff2-e3c576d035a5
+- !<RenderMeshVisual/48950993-8e4b-4595-ad36-dedf6e124134>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fd9c5c3c-3ad7-459e-983c-bfcd1f4b41cd
+  Mesh: !<reference> 2c2c6823-f992-4745-a23f-5a0b7c3db76b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/4bdb4f7e-6f5d-4d82-b265-362c7fa76830>
+  PrefabRemaps:
+    []
+  Name: SakuraBarBackY14
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 14.500000, z: -6.450000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 12.800000, y: 0.400000, z: 0.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 340cd2b0-fe3d-452c-b552-421c0213e578
 - !<SceneObject/4c195c04-c397-454e-bd08-3485f37d84fe>
   PrefabRemaps:
     []
@@ -1847,6 +2273,26 @@
     - !<own> 9c3a7929-faa9-4369-a85c-c75a6ab4eee7
   Components:
     []
+- !<RenderMeshVisual/4c7f2046-2dfa-493e-b3db-b6a03d4a66e2>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/4cb212ad-5246-4215-adf1-aaf3ccfc0e9c>
   PrefabRemaps:
     []
@@ -1917,6 +2363,41 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<RenderMeshVisual/5046f796-5ad1-436c-a431-8ade25e6d007>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/52954edd-8cf7-422c-89cb-4ff3d6dbc9ca>
+  PrefabRemaps:
+    []
+  Name: SakuraRimBottomFront
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 1.600000, z: 6.400000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 14.000000, y: 1.200000, z: 1.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 755b41a7-d4fe-4897-a130-a01cd3495a96
 - !<SceneObject/52ecefe4-5642-445a-ad16-52ce818076bc>
   PrefabRemaps:
     []
@@ -1947,6 +2428,26 @@
     - !<own> 46b79537-a269-46f1-9483-500d7a4170d6
   Components:
     []
+- !<RenderMeshVisual/54868a31-aeae-457e-8ff2-e3c576d035a5>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/548a8e5d-d270-426d-be8b-c575d79fe5f6>
   PrefabRemaps:
     []
@@ -2047,6 +2548,26 @@
     - !<own> 82087c8b-31cf-4e30-8090-c196460ea604
   Components:
     []
+- !<RenderMeshVisual/5b53f82e-9e59-487b-9ef2-c7820465f177>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 22352ea2-976b-41d2-aec4-2d78cb028af2
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/5b6e5230-877f-413b-9b31-7ab72d2c1bfe>
   PrefabRemaps:
     []
@@ -2283,6 +2804,39 @@
   ScriptTypes:
     "":
       {}
+- !<SceneObject/6338c433-843e-4ee7-b634-324ca3299049>
+  PrefabRemaps:
+    []
+  Name: SakuraBarLeftV
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -6.450000, y: 11.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.200000, y: 18.600000, z: 0.400000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 22c6610e-85ac-4fcb-889e-e7ac12e4112f
+- !<SceneObject/636b8339-3dfa-4507-a633-a8cf05941a8a>
+  PrefabRemaps:
+    []
+  Name: TaffShape (flat LED head)
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 900d434e-7c4b-4cc5-bb6b-69faa0244d5e
+    - !<own> 5cc5fa81-06df-4f38-a41c-124d23118f59
+    - !<own> bdf303a7-325f-4c1e-a980-6517d12ce77b
+    - !<own> dc64d3c7-49c5-404c-b2a2-512555b35a40
+  Components:
+    []
 - !<RenderMeshVisual/6395b01d-2800-4d13-87e3-075a75f79f51>
   PrefabRemaps:
     []
@@ -2445,6 +2999,21 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<SceneObject/69c03877-1704-4e98-83fa-871aa6721d4f>
+  PrefabRemaps:
+    []
+  Name: SakuraPost0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -6.400000, y: 11.000000, z: -6.400000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.200000, y: 20.000000, z: 1.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e7a0f7a4-07be-4ba4-a0c0-b03a4e4941d0
 - !<SceneObject/6a7a67db-5675-49bb-8f31-ba0588e3cffc>
   PrefabRemaps:
     []
@@ -2534,6 +3103,41 @@
   ShadowDensity: 1.000000
   Materials:
     - !<reference> 1aee7db3-e263-4219-a060-2546a98b0392
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6cc3be2e-b80b-4fdc-91b0-13e37e325b7d>
+  PrefabRemaps:
+    []
+  Name: SakuraRimBottomBack
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 1.600000, z: -6.400000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 14.000000, y: 1.200000, z: 1.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bdfdc1d4-88b5-40de-8275-606446cf40b5
+- !<RenderMeshVisual/6d091373-a430-4730-9901-673020d7df74>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
   Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
   Skin: !<reference> 00000000-0000-0000-0000-000000000000
   BlendShapesEnabled: true
@@ -2664,6 +3268,26 @@
   ShadowDensity: 1.000000
   Materials:
     - !<reference> cd2022e2-33ec-430b-934f-744fcaf636f9
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/755b41a7-d4fe-4897-a130-a01cd3495a96>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
   Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
   Skin: !<reference> 00000000-0000-0000-0000-000000000000
   BlendShapesEnabled: true
@@ -2834,6 +3458,41 @@
     - !<own> 3b4f5057-b516-4d3b-9c8d-14c81af2f505
   Components:
     []
+- !<RenderMeshVisual/7d11fa56-71f9-4fd9-ba47-ccaf76ee4e96>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/7e0d6df4-66e3-4ca9-bbda-9cb4b0e6ecf7>
+  PrefabRemaps:
+    []
+  Name: MushroomStemFlareLow
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 2.250000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 4.400000, y: 1.500000, z: 4.400000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bf4d2f9f-ae52-4fe5-9065-126bef6e265b
 - !<SceneObject/7e2075c6-0882-4275-8365-16a03da73298>
   PrefabRemaps:
     []
@@ -2932,6 +3591,21 @@
     - !<own> 89cf8e8f-2c6a-416a-b33c-bade7f7f01c3
   Components:
     - !<own> 1e597c94-4051-4763-a3ec-c2c3db6269dc
+- !<SceneObject/80ede850-45e2-4d89-9885-bebfe85d55d1>
+  PrefabRemaps:
+    []
+  Name: SakuraBarBackV
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 11.000000, z: -6.450000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.400000, y: 18.600000, z: 0.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b941dec2-df4d-4453-bed9-4e04779c4e06
 - !<SceneObject/81eefbca-baa5-461d-8f2b-201ee1e62554>
   PrefabRemaps:
     []
@@ -2993,6 +3667,21 @@
     []
   Components:
     - !<own> 62967490-d66e-4479-8829-e5c9da5b5b57
+- !<SceneObject/831e1a01-a54d-4ca0-87b4-0c592e77405b>
+  PrefabRemaps:
+    []
+  Name: SakuraRimTopFront
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 20.400000, z: 6.400000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 14.000000, y: 1.200000, z: 1.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b9de1a78-92a4-4336-afcd-4ba9270abedc
 - !<SceneObject/8363e9a6-cd83-4889-abd4-6521e394f244>
   PrefabRemaps:
     []
@@ -3086,6 +3775,42 @@
     []
   Components:
     - !<own> 9cf29d01-6ec1-4f6a-a321-d6f13eb0054e
+- !<SceneObject/8a394098-2c2a-4952-b8b4-8e3bb2a0b39e>
+  PrefabRemaps:
+    []
+  Name: AiPreviewAgent Handler
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f2f36a8f-f684-4bc2-9935-d81339ed4ce7
+    - !<own> a964c998-8e4e-4fad-9edd-da4d0065bef6
+- !<RenderMeshVisual/8a46a1bb-2c13-4d53-892a-29d66ef91fb6>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/8b877074-7eee-4be1-b669-714f8d5a1da3>
   PrefabRemaps:
     []
@@ -3188,6 +3913,36 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<SceneObject/8e6640db-9f2a-4828-b135-70b4d3a8af3d>
+  PrefabRemaps:
+    []
+  Name: MushroomStemPole
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 11.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 2.000000, y: 20.000000, z: 2.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 26e5479e-b5aa-41a2-9b15-b97d14a2ffb6
+- !<SceneObject/8ecdb894-e852-4959-b9d0-e663a48331b1>
+  PrefabRemaps:
+    []
+  Name: SakuraBarFrontV
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 11.000000, z: 6.450000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.400000, y: 18.600000, z: 0.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ee5b80ce-3ede-4a75-83b3-5c05f47090b9
 - !<ScriptComponent/8f4f73cf-5a0c-40a2-b8f3-f83a5a9369b7>
   PrefabRemaps:
     []
@@ -3271,6 +4026,26 @@
     []
   Components:
     - !<own> 311a725e-8dfe-44bd-b59b-00bcd54f7f9d
+- !<RenderMeshVisual/91689f78-fb3f-48e4-a1cd-913dc1f58305>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/9329170a-0381-4c86-bc42-08034ab4c868>
   PrefabRemaps:
     []
@@ -3286,6 +4061,26 @@
     []
   Components:
     - !<own> c54a3247-8611-4e68-8344-1b39e8ccf868
+- !<RenderMeshVisual/9372ebb6-1ba5-438d-85ca-6a06cd5ec13d>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 22352ea2-976b-41d2-aec4-2d78cb028af2
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<ScriptComponent/93a6c251-5464-4f36-afcd-bede59be2502>
   PrefabRemaps:
     []
@@ -3396,6 +4191,41 @@
     - !<own> a4de4ce7-f468-4966-8a06-e29eea60c023
   Components:
     []
+- !<RenderMeshVisual/990678c6-41e6-4d24-80b9-1756effd42a2>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/99080f63-0931-4e69-b7f8-8f2bc846d695>
+  PrefabRemaps:
+    []
+  Name: SakuraPost3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.400000, y: 11.000000, z: 6.400000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.200000, y: 20.000000, z: 1.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5046f796-5ad1-436c-a431-8ade25e6d007
 - !<SceneObject/998ecc35-b281-4935-ba74-741a8001725e>
   PrefabRemaps:
     []
@@ -3426,6 +4256,43 @@
     - !<own> 0cffb60e-73f6-43c5-bb4f-286d39e0f1f6
   Components:
     []
+- !<ScriptComponent/9c9bdc61-d024-4639-b361-15c7d5fe84ca>
+  PrefabRemaps:
+    []
+  Name: LumenLampPicker
+  Enabled: true
+  ScriptAsset: !<reference> ce2b6374-3c00-4394-8392-1aa3a9deb892
+  ScriptInputsDefault:
+    miniTaff: true
+    miniSakura: true
+    miniMushroom: true
+    stageSpinDegPerSec: true
+    bubbleHeightCm: true
+    bubbleTowardChairCm: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      controller: !<MappingBased.AssignableType_1> 8f4f73cf-5a0c-40a2-b8f3-f83a5a9369b7
+      shadeDrag: !<MappingBased.AssignableType_2> 9e2ea282-8c98-4e43-81a8-16a56441bd21
+      baseDrag: !<MappingBased.AssignableType_3> da33dd04-3ba1-4a98-8c1b-017a91c76f3c
+      taffShapeRoot: !<reference.SceneObject> 636b8339-3dfa-4507-a633-a8cf05941a8a
+      sakuraShapeRoot: !<reference.SceneObject> e9672277-b68d-468f-ac4e-394b7f64a28f
+      mushroomShapeRoot: !<reference.SceneObject> 2d521ec9-1862-4a4f-8705-a5867f431eea
+      lamp: !<reference.SceneObject> da94ee94-e51c-4106-9e9e-40f512bfccf5
+      cameraObject: !<reference.SceneObject> 00000000-0000-0065-0000-000000000064
+      faceMesh: !<reference.RenderMesh> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+      circleMesh: !<reference.RenderMesh> 2c2c6823-f992-4745-a23f-5a0b7c3db76b
+      faceMaterial: !<reference.Material> 8662be50-e6b1-47c7-8151-50d4f80ba6fa
+      miniTaff: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      miniSakura: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      miniMushroom: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      stageSpinDegPerSec: !<float> 18.000000
+      bubbleHeightCm: !<float> 55.000000
+      bubbleTowardChairCm: !<float> 8.000000
+  ScriptTypes:
+    "":
+      {}
 - !<ScriptComponent/9ca8bf6a-28e9-4f4c-ac5d-5d4f9a41debd>
   PrefabRemaps:
     []
@@ -3497,6 +4364,27 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<ScriptComponent/9e2ea282-8c98-4e43-81a8-16a56441bd21>
+  PrefabRemaps:
+    []
+  Name: LumenDeskDraggable
+  Enabled: true
+  ScriptAsset: !<reference> 535760f8-a548-4e5f-8a25-d8015a149da3
+  ScriptInputsDefault:
+    moveThresholdCm: true
+    zoneName: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      moveThresholdCm: !<float> 2.000000
+      colliderSize: !<Vec3> {x: 30.000000, y: 28.000000, z: 14.000000}
+      colliderCenter: !<Vec3> {x: 0.000000, y: 24.000000, z: 0.000000}
+      moveTarget: !<reference.SceneObject> da94ee94-e51c-4106-9e9e-40f512bfccf5
+      zoneName: GrabZone
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/9e373d68-993f-4c8f-83a0-6644f1d9fefd>
   PrefabRemaps:
     []
@@ -3599,6 +4487,21 @@
     []
   Components:
     - !<own> cee1a46f-6884-478b-9021-5a91ffbf18b7
+- !<SceneObject/a480db33-b3b8-4256-833f-82683907647d>
+  PrefabRemaps:
+    []
+  Name: SakuraPost1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.400000, y: 11.000000, z: -6.400000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.200000, y: 20.000000, z: 1.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 46d2f82a-fe57-4775-b77f-f7cde56f0cb4
 - !<SceneObject/a4b1ce71-4840-4493-bc52-58f3c13933e1>
   PrefabRemaps:
     []
@@ -3706,22 +4609,6 @@
     - !<own> d5f63266-b1ce-419f-847b-3c9f347b3ee2
   Components:
     []
-- !<ScriptComponent/a6bc220a-bec3-4aae-8fce-317a26ad99d9>
-  PrefabRemaps:
-    []
-  Name: AgentInspectScript
-  Enabled: true
-  ScriptAsset: !<reference> 0b25079c-f5bf-4c6d-96c4-f43b89dfa213
-  ScriptInputsDefault:
-    {}
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      {}
-  ScriptTypes:
-    "":
-      {}
 - !<SceneObject/a7526b33-fca3-4f28-8e32-b0e9aa13c4b4>
   PrefabRemaps:
     []
@@ -3782,6 +4669,42 @@
     []
   Components:
     - !<own> 1909ce34-9731-4783-92c7-264f39a26405
+- !<RenderMeshVisual/a929b170-c39d-4b18-b6bf-d9a21bb64c8c>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ScriptComponent/a964c998-8e4e-4fad-9edd-da4d0065bef6>
+  PrefabRemaps:
+    []
+  Name: AgentInteractScript
+  Enabled: true
+  ScriptAsset: !<reference> 29091811-e792-46be-bfa4-28ddec5f11be
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/a98a7d22-28b9-4357-97cd-1486e721ac5d>
   PrefabRemaps:
     []
@@ -3847,6 +4770,41 @@
     - !<own> f6687ab7-52ac-408d-a892-8a9559125450
   Components:
     []
+- !<RenderMeshVisual/ac66878c-ec8d-4b95-a617-585334348c65>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b0a17bd0-f2d7-4bbc-91a1-795905511c23>
+  PrefabRemaps:
+    []
+  Name: MushroomDomeRim
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 21.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 20.600000, y: 0.600000, z: 20.600000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 437e3d7e-28eb-4b53-bae8-245fce1361d3
 - !<ScriptComponent/b1645e38-71f7-424d-95e0-46179bd69969>
   PrefabRemaps:
     []
@@ -3904,6 +4862,26 @@
     []
   Components:
     - !<own> 32ea6e34-ee4d-43a9-8db7-1579c630eeb5
+- !<RenderMeshVisual/b20e90fa-fc32-41aa-8210-f7a17ef7a9c0>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/b22d97e6-4c06-4135-af29-d26adb2b9d86>
   PrefabRemaps:
     []
@@ -3989,6 +4967,21 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<SceneObject/b4b6f759-bdc0-44e4-a630-bb32901b8659>
+  PrefabRemaps:
+    []
+  Name: SakuraPaperTop
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 20.900000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 12.800000, y: 0.300000, z: 12.800000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 31551986-e571-4d03-96e8-99a406a36ad6
 - !<RenderMeshVisual/b51563b6-7f7e-447c-a1b4-c1144d9ecfb6>
   PrefabRemaps:
     []
@@ -4024,6 +5017,21 @@
     - !<own> fcc185fc-4e88-4e9e-9c71-40bd83b1b0ed
   Components:
     []
+- !<SceneObject/b599a31a-f8ef-4bd4-bcb4-d7b697380593>
+  PrefabRemaps:
+    []
+  Name: SakuraRimBottomRight
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.400000, y: 1.600000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.200000, y: 1.200000, z: 14.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8a46a1bb-2c13-4d53-892a-29d66ef91fb6
 - !<SceneObject/b5b77b30-311a-42bd-ba5c-7f5e1beda7b7>
   PrefabRemaps:
     []
@@ -4054,6 +5062,26 @@
     []
   Components:
     - !<own> 2c3a6336-a3ad-483e-9be2-465a94a95403
+- !<RenderMeshVisual/b7733f3f-c2b8-4007-a6c4-84ad964dcb9e>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/b786dabc-29e4-4cfa-8a84-f39604ffcbdd>
   PrefabRemaps:
     []
@@ -4069,21 +5097,6 @@
     []
   Components:
     []
-- !<SceneObject/b82efcd2-2483-48bd-85db-6a225f3665d0>
-  PrefabRemaps:
-    []
-  Name: AiPreviewAgent Handler
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> a6bc220a-bec3-4aae-8fce-317a26ad99d9
 - !<SceneObject/b859e31c-4c76-46bd-bd6a-042228e52728>
   PrefabRemaps:
     []
@@ -4114,6 +5127,61 @@
     - !<own> 11ac73c9-b802-4eb6-abf5-f73054ca7e20
   Components:
     []
+- !<RenderMeshVisual/b941dec2-df4d-4453-bed9-4e04779c4e06>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/b9de1a78-92a4-4336-afcd-4ba9270abedc>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/bb471b16-ee55-46ae-9e71-088bf74d940f>
+  PrefabRemaps:
+    []
+  Name: MushroomBaseDisc
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.750000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 12.400000, y: 1.500000, z: 12.400000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d7c802fc-f596-4823-85fe-7064e6ae90c9
 - !<SceneObject/bb75b5ea-8baf-4d8d-bcf8-49bd79873881>
   PrefabRemaps:
     []
@@ -4256,6 +5324,26 @@
     []
   Components:
     - !<own> 74f1a800-d886-443c-bdf0-00f8c5b3d7dc
+- !<RenderMeshVisual/bdfdc1d4-88b5-40de-8275-606446cf40b5>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/bf2095b6-c6f8-48c8-b840-e0a6cec0dc99>
   PrefabRemaps:
     []
@@ -4271,6 +5359,41 @@
     []
   Components:
     []
+- !<RenderMeshVisual/bf4d2f9f-ae52-4fe5-9065-126bef6e265b>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 38320798-956b-44a4-972b-be107adc845a
+  Mesh: !<reference> 2c2c6823-f992-4745-a23f-5a0b7c3db76b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c0eaeb7b-0e96-4b1b-86c6-a923859c0efa>
+  PrefabRemaps:
+    []
+  Name: SakuraBasePlate
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.500000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 15.000000, y: 1.000000, z: 15.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a929b170-c39d-4b18-b6bf-d9a21bb64c8c
 - !<SceneObject/c18e7665-c783-4fc3-84ad-9c5e8064faea>
   PrefabRemaps:
     []
@@ -4286,6 +5409,21 @@
     []
   Components:
     - !<own> e3ecd824-36e7-439e-9d6f-bd4b7eb045b2
+- !<SceneObject/c2831abf-bf39-49fc-88d8-f831e85444bb>
+  PrefabRemaps:
+    []
+  Name: SakuraPost2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -6.400000, y: 11.000000, z: 6.400000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.200000, y: 20.000000, z: 1.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4c7f2046-2dfa-493e-b3db-b6a03d4a66e2
 - !<RenderMeshVisual/c54a3247-8611-4e68-8344-1b39e8ccf868>
   PrefabRemaps:
     []
@@ -4405,6 +5543,26 @@
     - !<own> 0a0e1d78-8246-4f5b-ab1a-fdc51837956d
   Components:
     []
+- !<RenderMeshVisual/ca529b74-62ef-4f51-bc5c-17c3b60b8701>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 38320798-956b-44a4-972b-be107adc845a
+  Mesh: !<reference> 6b4d00d1-5ffc-4478-9c52-b8a47478b696
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<Skin/ccf4d3bc-d3c2-4580-b9c5-62f164ef7eef>
   PrefabRemaps:
     []
@@ -4530,6 +5688,41 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<SceneObject/cf13d46a-4e37-4c0e-9b13-c0bfa13758c1>
+  PrefabRemaps:
+    []
+  Name: SakuraPaperFront
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 11.000000, z: 6.200000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 12.800000, y: 18.600000, z: 0.300000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5b53f82e-9e59-487b-9ef2-c7820465f177
+- !<RenderMeshVisual/cf72e9cc-c75d-4555-a4b1-2070981a849e>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/d08269e3-acd4-4156-b5b9-477ca259611d>
   PrefabRemaps:
     []
@@ -4560,6 +5753,26 @@
     []
   Components:
     - !<own> b51563b6-7f7e-447c-a1b4-c1144d9ecfb6
+- !<RenderMeshVisual/d10c3678-584c-42a1-a13f-bba58435dcd2>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/d2403c53-9c5e-4262-af7e-276dc885332b>
   PrefabRemaps:
     []
@@ -4640,6 +5853,26 @@
     - !<own> bbcbfc17-8d65-4333-bce1-6f7239f690b8
   Components:
     []
+- !<RenderMeshVisual/d7c802fc-f596-4823-85fe-7064e6ae90c9>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0591ceee-054c-484d-8929-adbbfb21e165
+  Mesh: !<reference> 2c2c6823-f992-4745-a23f-5a0b7c3db76b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/d9071294-12e8-425f-98f1-bf308a02639e>
   PrefabRemaps:
     []
@@ -4670,6 +5903,21 @@
     - !<own> 74d13517-1dbf-42e6-b536-27afc4909c65
   Components:
     []
+- !<SceneObject/d966f76c-6985-442e-b9cf-3607e6904f3d>
+  PrefabRemaps:
+    []
+  Name: SakuraRimTopLeft
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -6.400000, y: 20.400000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.200000, y: 1.200000, z: 14.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b7733f3f-c2b8-4007-a6c4-84ad964dcb9e
 - !<SceneObject/da214b27-43a7-4db4-90fd-993798e859d9>
   PrefabRemaps:
     []
@@ -4695,6 +5943,8 @@
     moveThresholdCm: true
     colliderSize: true
     colliderCenter: true
+    moveTarget: true
+    zoneName: true
   ScriptTypesDefault:
     {}
   ScriptInputs:
@@ -4702,6 +5952,8 @@
       moveThresholdCm: !<float> 2.000000
       colliderSize: !<Vec3> {x: 12.000000, y: 10.000000, z: 12.000000}
       colliderCenter: !<Vec3> {x: 0.000000, y: 5.000000, z: 0.000000}
+      moveTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      zoneName: GrabZone
   ScriptTypes:
     "":
       {}
@@ -4733,12 +5985,27 @@
     HasSegmentScaleCompensation: false
   Children:
     - !<own> d5be9ae4-aee4-4ffa-b8d7-e1e24a57b9ae
-    - !<own> 900d434e-7c4b-4cc5-bb6b-69faa0244d5e
-    - !<own> 5cc5fa81-06df-4f38-a41c-124d23118f59
-    - !<own> bdf303a7-325f-4c1e-a980-6517d12ce77b
-    - !<own> dc64d3c7-49c5-404c-b2a2-512555b35a40
+    - !<own> e9672277-b68d-468f-ac4e-394b7f64a28f
+    - !<own> 2d521ec9-1862-4a4f-8705-a5867f431eea
+    - !<own> e29fab71-b363-4fbe-a7b2-9cdc1d0b0724
+    - !<own> 636b8339-3dfa-4507-a633-a8cf05941a8a
   Components:
     - !<own> da33dd04-3ba1-4a98-8c1b-017a91c76f3c
+- !<SceneObject/dabb3bcf-4510-42ec-aeb7-32775047944f>
+  PrefabRemaps:
+    []
+  Name: SakuraBarRightV
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.450000, y: 11.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.200000, y: 18.600000, z: 0.400000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 91689f78-fb3f-48e4-a1cd-913dc1f58305
 - !<SceneObject/db990f1a-7a16-465d-990d-66031a47449b>
   PrefabRemaps:
     []
@@ -4839,6 +6106,21 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<SceneObject/df6c0495-8cf7-4b8b-b576-46ac19a923c3>
+  PrefabRemaps:
+    []
+  Name: MushroomGlowDisc
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 20.700001, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 13.000000, y: 0.200000, z: 13.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 48950993-8e4b-4595-ad36-dedf6e124134
 - !<RenderMeshVisual/e1031f7e-3474-489f-a529-282f7192f812>
   PrefabRemaps:
     []
@@ -4859,6 +6141,36 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<SceneObject/e1c505ec-2569-4fc8-9d64-f97802fcebb2>
+  PrefabRemaps:
+    []
+  Name: SakuraRimBottomLeft
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -6.400000, y: 1.600000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.200000, y: 1.200000, z: 14.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> cf72e9cc-c75d-4555-a4b1-2070981a849e
+- !<SceneObject/e29fab71-b363-4fbe-a7b2-9cdc1d0b0724>
+  PrefabRemaps:
+    []
+  Name: ShadeHandle
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9e2ea282-8c98-4e43-81a8-16a56441bd21
 - !<SceneObject/e2ba526d-75d1-466b-86a5-9cd7c42dca84>
   PrefabRemaps:
     []
@@ -4984,6 +6296,26 @@
     - !<own> 0f983d21-20bc-4d89-a991-fbb95bacbd64
   Components:
     []
+- !<RenderMeshVisual/e7a0f7a4-07be-4ba4-a0c0-b03a4e4941d0>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/e9454e66-5d09-4a8a-bcd7-dea762326a48>
   PrefabRemaps:
     []
@@ -4999,6 +6331,50 @@
     []
   Components:
     - !<own> 9ca8bf6a-28e9-4f4c-ac5d-5d4f9a41debd
+- !<SceneObject/e9672277-b68d-468f-ac4e-394b7f64a28f>
+  PrefabRemaps:
+    []
+  Name: "SakuraShape (paper box lamp, stand-in)"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c0eaeb7b-0e96-4b1b-86c6-a923859c0efa
+    - !<own> 69c03877-1704-4e98-83fa-871aa6721d4f
+    - !<own> a480db33-b3b8-4256-833f-82683907647d
+    - !<own> c2831abf-bf39-49fc-88d8-f831e85444bb
+    - !<own> 99080f63-0931-4e69-b7f8-8f2bc846d695
+    - !<own> 52954edd-8cf7-422c-89cb-4ff3d6dbc9ca
+    - !<own> 6cc3be2e-b80b-4fdc-91b0-13e37e325b7d
+    - !<own> e1c505ec-2569-4fc8-9d64-f97802fcebb2
+    - !<own> b599a31a-f8ef-4bd4-bcb4-d7b697380593
+    - !<own> 831e1a01-a54d-4ca0-87b4-0c592e77405b
+    - !<own> 35195bc8-0d20-456d-a6a6-95278b0932eb
+    - !<own> d966f76c-6985-442e-b9cf-3607e6904f3d
+    - !<own> 443dd157-0636-4ff9-a15c-951c9b5cd73a
+    - !<own> cf13d46a-4e37-4c0e-9b13-c0bfa13758c1
+    - !<own> fd912dd3-e0e7-4d04-8653-8a2f4fc47af8
+    - !<own> 1c618f5b-e475-46ba-8be1-37887f4510cf
+    - !<own> 08f70b45-1515-41fd-a285-44e41ab5b8fa
+    - !<own> b4b6f759-bdc0-44e4-a630-bb32901b8659
+    - !<own> 3006c406-c915-4786-8a2b-f7acbe31d764
+    - !<own> 121d7686-36da-4ff4-88dc-b960b2055f46
+    - !<own> 482a22e3-a5fe-4a33-8748-ad8b49e02e71
+    - !<own> 2164034a-8032-4fc3-bae2-ddf8730fe744
+    - !<own> f17fcdaf-5d06-489a-9fd2-d6c4c1034720
+    - !<own> 4bdb4f7e-6f5d-4d82-b265-362c7fa76830
+    - !<own> fb304cbf-a0c2-4926-a4f4-5339a9103161
+    - !<own> 2f924890-779c-4b0a-9b1a-9d08ff87a28c
+    - !<own> 8ecdb894-e852-4959-b9d0-e663a48331b1
+    - !<own> 80ede850-45e2-4d89-9885-bebfe85d55d1
+    - !<own> 6338c433-843e-4ee7-b634-324ca3299049
+    - !<own> dabb3bcf-4510-42ec-aeb7-32775047944f
+  Components:
+    []
 - !<RenderMeshVisual/e96fa241-3fac-465c-ad2e-b71442b16bde>
   PrefabRemaps:
     []
@@ -5081,6 +6457,26 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<RenderMeshVisual/ee5b80ce-3ede-4a75-83b3-5c05f47090b9>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b43de02-e50e-4e22-9444-485bf5b5957a
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/f0394c5d-4c44-4c65-a77c-e1c7e05ca905>
   PrefabRemaps:
     []
@@ -5111,6 +6507,21 @@
     []
   Components:
     - !<own> 5dc5d353-9b00-49f3-bbcb-0fddb761cb73
+- !<SceneObject/f17fcdaf-5d06-489a-9fd2-d6c4c1034720>
+  PrefabRemaps:
+    []
+  Name: SakuraBarFrontY14
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 14.500000, z: 6.450000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 12.800000, y: 0.400000, z: 0.200000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2fc0dda8-0784-4f60-8136-f71b83206ea3
 - !<SceneObject/f2bcc82f-4f54-4251-9cd1-5ce4966838d2>
   PrefabRemaps:
     []
@@ -5146,6 +6557,22 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<ScriptComponent/f2f36a8f-f684-4bc2-9935-d81339ed4ce7>
+  PrefabRemaps:
+    []
+  Name: AgentInspectScript
+  Enabled: true
+  ScriptAsset: !<reference> 0b25079c-f5bf-4c6d-96c4-f43b89dfa213
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/f36287fd-ed56-442d-ba20-78f9ef6f3502>
   PrefabRemaps:
     []
@@ -5408,6 +6835,41 @@
     []
   Components:
     - !<own> 5ec91b1c-5234-4abc-91d8-50eaf334d325
+- !<RenderMeshVisual/f9235c17-4f3c-4cb8-b043-e9e5fa1e6f34>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 22352ea2-976b-41d2-aec4-2d78cb028af2
+  Mesh: !<reference> 2312b0b7-df64-4b55-b87a-7af5c1c2300a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/fb304cbf-a0c2-4926-a4f4-5339a9103161>
+  PrefabRemaps:
+    []
+  Name: SakuraBarLeftY14
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -6.450000, y: 14.500000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.200000, y: 0.400000, z: 12.800000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6d091373-a430-4730-9901-673020d7df74
 - !<SceneObject/fcc185fc-4e88-4e9e-9c71-40bd83b1b0ed>
   PrefabRemaps:
     []
@@ -5458,6 +6920,21 @@
     []
   Components:
     - !<own> dc05dce9-242d-47a7-b9fb-91988ed593bc
+- !<SceneObject/fd912dd3-e0e7-4d04-8653-8a2f4fc47af8>
+  PrefabRemaps:
+    []
+  Name: SakuraPaperBack
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 11.000000, z: -6.200000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 12.800000, y: 18.600000, z: 0.300000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f9235c17-4f3c-4cb8-b043-e9e5fa1e6f34
 - !<SceneObject/fe93d992-1114-4f1f-8bef-0a0bbd75747d>
   PrefabRemaps:
     []

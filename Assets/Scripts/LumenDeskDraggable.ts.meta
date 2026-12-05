@@ -30,7 +30,9 @@
   ScriptInputsHidden:
     colliderCenter: false
     colliderSize: false
+    moveTarget: false
     moveThresholdCm: false
+    zoneName: false
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -43,6 +45,8 @@
     - moveThresholdCm: !<float> 2.000000
       colliderSize: !<Vec3> {x: 12.000000, y: 10.000000, z: 12.000000}
       colliderCenter: !<Vec3> {x: 0.000000, y: 5.000000, z: 0.000000}
+      moveTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      zoneName: GrabZone
   ScriptTypes:
     -
       {}
@@ -53,4 +57,6 @@
     - '// @input float moveThresholdCm = 2 {"hint":"A pinch that moves more than this (cm) is a drag and does not count as a tap.", "widget":"slider", "min":0.5, "max":10, "step":0.5}'
     - '// @input vec3 colliderSize = {12,10,12} {"hint":"Collider box size (cm) — the grab target. Keep generous so it is easy to aim at."}'
     - "// @input vec3 colliderCenter = {0,5,0} {\"hint\":\"Collider centre offset from this object's origin (cm).\"}"
+    - '// @input SceneObject moveTarget {"hint":"Optional: object actually moved by a drag. Leave unset to move this object (default). Set to drag a shade handle while moving the whole lamp."}'
+    - "// @input string zoneName = \"GrabZone\" {\"hint\":\"Name of the generated grab-zone child. Keep 'GrabZone' unless two draggables share a parent.\"}"
     - '// @ui {"widget":"group_end"}'

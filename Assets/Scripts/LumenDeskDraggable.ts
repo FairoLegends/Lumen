@@ -26,6 +26,15 @@ export class LumenDeskDraggable extends BaseScriptComponent {
   @input
   @hint("Collider centre offset from this object's origin (cm).")
   colliderCenter: vec3 = new vec3(0, 5, 0)
+
+  @input
+  @hint("Optional: object actually moved by a drag. Leave unset to move this object (default). Set to drag a shade handle while moving the whole lamp.")
+  @allowUndefined
+  moveTarget: SceneObject
+
+  @input
+  @hint("Name of the generated grab-zone child. Keep 'GrabZone' unless two draggables share a parent.")
+  zoneName: string = "GrabZone"
   @ui.group_end
 
   /** fires when a pinch is released without moving more than moveThresholdCm */
@@ -46,7 +55,7 @@ export class LumenDeskDraggable extends BaseScriptComponent {
   interactable: Interactable
 
   onAwake() {
-    const zone = global.scene.createSceneObject("GrabZone")
+    const zone = global.scene.createSceneObject(this.zoneName)
     zone.setParent(this.sceneObject)
     zone.getTransform().setLocalPosition(this.colliderCenter)
     const col = zone.createComponent("Physics.ColliderComponent") as ColliderComponent
@@ -72,6 +81,21 @@ export class LumenDeskDraggable extends BaseScriptComponent {
     this.maxZ = maxZ
   }
 
+  /** use another draggable's desk plane and bounds (shade handle copies the lamp base) */
+  copyBoundsFrom(o: LumenDeskDraggable) {
+    this.boundsSource = o
+  }
+  private boundsSource: LumenDeskDraggable = null
+  private syncBounds() {
+    const o = this.boundsSource
+    if (o) this.configure(o.planeY, o.minX, o.maxX, o.minZ, o.maxZ)
+  }
+
+  /** the transform a drag moves: moveTarget if set, else this object */
+  private movedTransform(): Transform {
+    return (this.moveTarget ?? this.sceneObject).getTransform()
+  }
+
   get isDragging(): boolean {
     return this._dragging
   }
@@ -84,7 +108,8 @@ export class LumenDeskDraggable extends BaseScriptComponent {
 
   /** programmatic move (clamped) — used by tests/scenarios */
   setDeskPosition(x: number, z: number) {
-    const t = this.getTransform()
+    this.syncBounds()
+    const t = this.movedTransform()
     const p = t.getWorldPosition()
     t.setWorldPosition(new vec3(this.clampX(x), p.y, this.clampZ(z)))
     this.onMoved.invoke(t.getWorldPosition())
@@ -107,8 +132,9 @@ export class LumenDeskDraggable extends BaseScriptComponent {
   }
 
   private begin(e: InteractorEvent) {
+    this.syncBounds()
     const hit = this.rayHit(e)
-    const p = this.getTransform().getWorldPosition()
+    const p = this.movedTransform().getWorldPosition()
     this.startPos = p
     this.maxMove = 0
     this._dragging = false
@@ -124,11 +150,11 @@ export class LumenDeskDraggable extends BaseScriptComponent {
     if (!hit) return
     if (!this.lastHit) {
       // first valid hit: recompute offset so the object does not jump
-      const p = this.getTransform().getWorldPosition()
+      const p = this.movedTransform().getWorldPosition()
       this.grabOffset = new vec3(p.x - hit.x, 0, p.z - hit.z)
     }
     this.lastHit = hit
-    const t = this.getTransform()
+    const t = this.movedTransform()
     const p = t.getWorldPosition()
     const nx = this.clampX(hit.x + this.grabOffset.x)
     const nz = this.clampZ(hit.z + this.grabOffset.z)

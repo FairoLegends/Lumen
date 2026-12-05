@@ -1,6 +1,7 @@
 import {findSceneObjectByName, sleep} from "Leaf.lspkg/Utils/common/Utils"
 import {getInteractables} from "Leaf.lspkg/Interactors/InteractableUtils"
 import {LumenController} from "../Scripts/LumenController"
+import {LumenLampPicker} from "../Scripts/LumenLampPicker"
 
 export function lumen(): LumenController {
   const so = findSceneObjectByName("Lumen")
@@ -16,6 +17,14 @@ export function grabZone(parentName: string): any {
   )
   if (!it) throw new Error("GrabZone under " + parentName + " not found")
   return it
+}
+
+export function picker(): LumenLampPicker {
+  const so = findSceneObjectByName("Lumen")
+  if (!so) throw new Error("SceneObject 'Lumen' not found")
+  const p = so.getComponent(LumenLampPicker.getTypeName()) as LumenLampPicker
+  if (!p) throw new Error("LumenLampPicker not found on 'Lumen'")
+  return p
 }
 
 export function standardButton(): any {

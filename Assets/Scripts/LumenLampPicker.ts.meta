@@ -1,0 +1,101 @@
+- !<AssetImportMetadata/a995448e-8b04-4cf8-abae-3edaa1028e7e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ce2b6374-3c00-4394-8392-1aa3a9deb892
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ce2b6374-3c00-4394-8392-1aa3a9deb892
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> c4d5d6b9-5b4e-4470-9702-3661f0979971
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/c4d5d6b9-5b4e-4470-9702-3661f0979971>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 036ea540-f659-433a-adf3-44f12bba6e0e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    baseDrag: false
+    bubbleHeightCm: false
+    bubbleTowardChairCm: false
+    cameraObject: false
+    circleMesh: false
+    controller: false
+    faceMaterial: false
+    faceMesh: false
+    lamp: false
+    miniMushroom: false
+    miniSakura: false
+    miniTaff: false
+    mushroomShapeRoot: false
+    sakuraShapeRoot: false
+    shadeDrag: false
+    stageSpinDegPerSec: false
+    taffShapeRoot: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - controller: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      shadeDrag: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      baseDrag: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      taffShapeRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sakuraShapeRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      mushroomShapeRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lamp: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      faceMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      circleMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      faceMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      miniTaff: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      miniSakura: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      miniMushroom: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      stageSpinDegPerSec: !<float> 18.000000
+      bubbleHeightCm: !<float> 55.000000
+      bubbleTowardChairCm: !<float> 8.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LumenLampPicker – three lamps + picker bubble</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input AssignableType_1 controller {"hint":"The LumenController that owns lighting; the picker drives it via applyLamp()."}'
+    - '// @input AssignableType_2 shadeDrag {"hint":"Shade handle draggable (on the lamp head). Tap opens/closes the bubble; drag moves the lamp."}'
+    - '// @input AssignableType_3 baseDrag {"hint":"Base draggable (on DeskLamp). The shade handle copies its desk bounds."}'
+    - '// @input SceneObject taffShapeRoot {"hint":"Taff shape root (flat-head study lamp). Shown when the Taff is selected."}'
+    - '// @input SceneObject sakuraShapeRoot {"hint":"Sakura shape root (paper box). Shown when the Sakura is selected."}'
+    - '// @input SceneObject mushroomShapeRoot {"hint":"Mushroom shape root (dome on a stem). Shown when the Mushroom is selected."}'
+    - '// @input SceneObject lamp {"hint":"Lamp root (DeskLamp). The bubble sits above and a little toward the chair from here."}'
+    - '// @input SceneObject cameraObject {"hint":"Camera the bubble turns to face (it does not follow the head)."}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Bubble build"}'
+    - '// @input Asset.RenderMesh faceMesh {"hint":"Unit box mesh (standard button). Used for the backing bar and arrow faces."}'
+    - '// @input Asset.RenderMesh circleMesh {"hint":"Cylinder mesh (LumenCylinder.mesh). Its round cap makes the real circles."}'
+    - '// @input Asset.Material faceMaterial {"hint":"Unlit material for faces (cloned, tinted light)."}'
+    - '// @input SceneObject miniTaff {"hint":"Mini 3D model of the Taff lamp for the stage. If empty, the whole DeskLamp (base+pole+head) is copied."}'
+    - '// @input SceneObject miniSakura {"hint":"Mini 3D model of the Sakura lamp for the stage."}'
+    - '// @input SceneObject miniMushroom {"hint":"Mini 3D model of the Mushroom lamp for the stage."}'
+    - '// @input float stageSpinDegPerSec = 18 {"hint":"Degrees per second the mini model turns on the stage. 0 stops it.", "widget":"slider", "min":0, "max":60, "step":1}'
+    - '// @input float bubbleHeightCm = 55 {"hint":"Fixed height of the bubble centre ABOVE THE DESK TOP (cm). Does not follow the lamp.", "widget":"slider", "min":30, "max":80, "step":1}'
+    - '// @input float bubbleTowardChairCm = 8 {"hint":"Shift of the bubble toward the chair (+z, cm). Keeps it off the laptop side.", "widget":"slider", "min":0, "max":20, "step":1}'
+    - '// @ui {"widget":"group_end"}'
