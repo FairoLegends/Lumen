@@ -31,8 +31,10 @@ The judges said the first version was too narrow: one desk, one purchase. Two th
 laptop: the laptop number climbs to about **269 lux** (still under 300, because my real lamp is not bright),
 the gamepad number changes as the lamp leaves it, and the bed does not move at all.
 
-**The bed stays dark.** The bed reads **23.1 lux** whatever the desk lamp does, because the lamp points
-straight down. A "Bed:" copy of that number sits on the desk so it is visible from the chair.
+**The bed stays dark.** With the Taff selected, the bed reads **23.1 lux** wherever the lamp is moved, because
+that lamp points straight down. A "Bed:" copy of that number sits on the desk so it is visible from the chair.
+The wider-beam lamps in the picker do spill a little onto the bed (about 26 lx with the mushroom lamp), which is
+still far too dark to read by.
 
 **Choosing a lamp.** At the same spot beside the laptop, the three lamps give different laptop readings
 (see the table below), so the picker shows which lamp actually helps this desk, not which one looks nicest.
