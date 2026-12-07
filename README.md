@@ -12,7 +12,8 @@ where do I put it, and what does it do to the rest of the room**, before I buy o
 
 Built for [Learn AR with SPECS](https://learn-specs.devpost.com/), Round 2.
 
-**Demo video:** https://youtu.be/l6JuAQY9_hU *(this link is the first version; the updated video replaces it)*
+**Demo video:** https://youtu.be/s_ZxpxASC5k (2:30, room mode and the lamp picker, narrated in my own voice).
+The first version from 25 November is still at https://youtu.be/l6JuAQY9_hU; its desk-only numbers are out of date.
 
 ## What changed after the live review
 
