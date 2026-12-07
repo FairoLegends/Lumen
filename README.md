@@ -12,8 +12,8 @@ where do I put it, and what does it do to the rest of the room**, before I buy o
 
 Built for [Learn AR with SPECS](https://learn-specs.devpost.com/), Round 2.
 
-**Demo video:** https://youtu.be/s_ZxpxASC5k (2:30, room mode and the lamp picker, narrated in my own voice).
-The first version from 25 November is still at https://youtu.be/l6JuAQY9_hU; its desk-only numbers are out of date.
+**Demo video:** https://youtu.be/l_5CesPzCBs (2:30, room mode and the lamp picker, narrated in my own voice, with a cleaner voice track and a night-room backdrop).
+Earlier cuts stay up for the record: the 25 November version at https://youtu.be/l6JuAQY9_hU (desk-only numbers, out of date) and a 7 December cut with the same words and a noisier voice track at https://youtu.be/s_ZxpxASC5k.
 
 ## What changed after the live review
 

@@ -23,9 +23,19 @@ marked as a phone check or an estimate. Where a claim is not backed by a test, i
   preview camera there reliably.
 - The narration is in my own words: I wrote it in Indonesian, it was translated into English, and
   **I recorded it myself**. No generated voice is used in the submitted video. The recording was
-  cleaned (high-pass, light denoise, de-esser, two small EQ moves, compression, gate, loudness to
-  -14 LUFS); no words were added, removed or re-ordered, and the pitch is untouched.
-- The title and information cards were produced for this project. No music is used.
+  cleaned with ffmpeg: high-pass at 80 Hz, a neural noise suppressor (`arnndn`, an RNNoise model, run before
+  any gain so the hiss is not amplified), de-esser, two small EQ moves, gentle compression and loudness to
+  -14 LUFS. No words were added, removed or re-ordered, and the pitch is untouched. An earlier cut (7 December,
+  linked in the README) used a lighter denoise followed by a gate and was audibly noisier; this one replaces it.
+- The RNNoise model file is `bd.rnnn` ("beguiling-drafter") from the public `GregorR/rnnoise-models` repository; its README
+  states the models are not creative work and are not subject to copyright. It is a noise-removal tool; it does not
+  generate or change speech.
+- The picture around the recording was added in editing by the AI assistant, at my request and to my feedback, using ffmpeg
+  and Python (Pillow): a night-room backdrop drawn in code, a rounded glass card, subtitles set from my own script, and
+  fades. The Lens Studio recording inside the card is unchanged apart from a crop and a contrast boost that hide the
+  preview window's grey frame.
+- The title and information cards were produced for this project. No music is used. The room backdrop was drawn
+  in code by the AI assistant; it is a stylised picture, not a scan of my room, and it has no link to the light model.
 
 ## What is a stand-in
 
