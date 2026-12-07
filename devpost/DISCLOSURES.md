@@ -21,8 +21,10 @@ marked as a phone check or an estimate. Where a claim is not backed by a test, i
   words; I did not edit the video by hand.
 - The bed scene is a **still image** of the bed. The walk to the bed is not shown moving, because I could not set the
   preview camera there reliably.
-- The narration is in my own words (written by me in Indonesian and translated into English). The spoken voice in
-  this version is a **generated voice**, or my own recording where the description says so.
+- The narration is in my own words: I wrote it in Indonesian, it was translated into English, and
+  **I recorded it myself**. No generated voice is used in the submitted video. The recording was
+  cleaned (high-pass, light denoise, de-esser, two small EQ moves, compression, gate, loudness to
+  -14 LUFS); no words were added, removed or re-ordered, and the pitch is untouched.
 - The title and information cards were produced for this project. No music is used.
 
 ## What is a stand-in
